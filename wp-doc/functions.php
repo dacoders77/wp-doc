@@ -4,7 +4,7 @@
  */
 defined( 'ABSPATH' ) || exit;
 
-define( 'WPDOC_VERSION', '1.0.0' );
+define( 'WPDOC_VERSION', '1.0.1' );
 define( 'WPDOC_PHONE', '(305) 789-6565' );
 define( 'WPDOC_TEL', 'tel:3057896565' );
 
