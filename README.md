@@ -26,3 +26,17 @@ GitHub repo → Settings → Secrets and variables → Actions:
 - `SSH_HOST` — server IP
 - `SSH_USER` — `deploy`
 - `SSH_KEY` — the private key printed above
+
+## Blog posts
+Write each post as `posts/<slug>.md`:
+```
+---
+title: Post title
+slug: post-title
+status: draft        # or publish
+excerpt: One-line summary
+categories: Hacked sites
+---
+Markdown body...
+```
+On push, the workflow converts it to HTML and creates or updates the post on the server (matched by slug). Deleting a file does not delete the post in WordPress.
