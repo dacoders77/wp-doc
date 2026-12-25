@@ -1,9 +1,21 @@
-# WP Doc theme
+# WP Doc website
 
-Lightweight WordPress theme for WP Doc (WordPress emergency recovery and backups). No page builder.
+This repository is a WordPress site whose front end is built and maintained by **Claude Code**.
 
-- `wp-doc/` — the theme
-- `.github/workflows/deploy.yml` — every push to `main` uploads the theme to the server
+## How it works
+1. **You describe it.** The site owner explains in plain words what the site should look like and say: pages, sections, colors, text.
+2. **Claude Code builds it.** Claude turns that description into a lightweight custom WordPress theme (`wp-doc/`), with no page builder.
+3. **GitHub deploys it.** Every push to `main` runs a GitHub Action (`.github/workflows/deploy.yml`) that uploads the theme to the WordPress server. Changes go live in about a minute.
+
+## What you can and can't edit in WordPress
+- **The design and page content are not editable in WordPress.** Layout, colors, menus and the text of every page live in the theme code. Editing a page in wp-admin changes nothing on the live site. To change any of it, ask Claude Code.
+- **Blog posts are the only part edited normally.** Write them in wp-admin (Posts → Add New), or ask Claude to write one: it adds a Markdown file to `posts/` and the deploy publishes it.
+
+## Repository layout
+- `wp-doc/` — the WordPress theme
+- `posts/` — blog posts written by Claude, one Markdown file each
+- `tools/` — scripts the deploy uses to publish posts
+- `.github/workflows/deploy.yml` — auto-deploy to the server
 
 ## What the theme does on activation
 Creates the pages it needs (Home, Blog, Emergency recovery, WP Doc Care, Who we help, Get help, and the six problem pages), sets Home as the front page and Blog as the posts page. Existing pages with the same slug are kept.
