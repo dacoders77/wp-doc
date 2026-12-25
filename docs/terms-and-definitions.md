@@ -1,18 +1,18 @@
 ---
-title: "6. Terms and definitions"
-section: Reference
-order: 30
-summary: Terms used in this specification.
+title: "2. Terms and definitions"
+section: Prologue
+order: 4
+summary: Base repository, child repository, backup, hard copy.
 ---
 
 | Term | Definition |
 | :---- | :---- |
-| Website  | [client website]  |
-| Wordpress | [https://wordpress.com/](https://wordpress.com/) The biggest and most popular free and open source CRM (content management system) |
-| Wordpress template / theme | An additional software installed on top of the Wordpress which extends features of the standard version giving users more ways to design and present their web sites |
-| Divi theme | [https://www.elegantthemes.com/layouts/lifestyle/home-rental-about-page](https://www.elegantthemes.com/layouts/lifestyle/home-rental-about-page)  A popular, nor free, graphical Wordpress template  |
-| Godaddy | [https://www.godaddy.com/](https://www.godaddy.com/) One of the biggest hosting providers |
-| Backup  | A set of files that contain all the information of the website. The backup is used in order to restore data after an event of breach or content corruption. Stored at the server |
-| Hard copy | The same as backup but written on Hard disk, Flash drive or other non power dependent memory. Not stored on servers. Inaccessible for viruses and attacks. Used to restore information after a complete loss of the server. Destructive actions, physical damage of the server, etc |
+| Base repository  | A private GitHub repository maintained by the software developer |
+| Child repository | A forked repository derived from the base repository. It contains the customer’s data, including source code, files, and database |
+| Backup | A backup stored on GitHub. It contains specific components ( source code, database snapshots, WordPress files, etc.) |
+| Zipped backup | A compressed backup file created and restored manually. It includes all components: source code, files, and other essential data |
+| Hard copy | A secure, power-independent USB memory device that contains the zipped backup for additional safety |
+| VPS | Virtual private server |
+| Administrator | Base repository owner  |
 
-*Table 1: Terms and Definitions*
+*Table: Terms and definitions*

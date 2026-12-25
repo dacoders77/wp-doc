@@ -1,31 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Architecture: WordPress runs in a Docker container on a Linux host; backups are stored on the host and in a private GitHub repository; a monitor compares production with the archive and emails alerts.">
-  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#C2410C"/></marker></defs>
-  <rect width="640" height="520" fill="#fff"/>
-  <rect x="20" y="20" width="360" height="300" rx="18" fill="#F7F8FA" stroke="#D1D5DB" stroke-width="2"/>
-  <text x="40" y="54" font-size="20" font-weight="700" fill="#111827">Client server</text>
-  <text x="40" y="78" font-size="15" fill="#6B7280">Debian Linux host · cron schedules</text>
-  <rect x="40" y="98" width="320" height="100" rx="14" fill="#fff" stroke="#2563EB" stroke-width="2"/>
-  <text x="60" y="130" font-size="17" font-weight="700" fill="#1D4ED8">Docker container</text>
-  <text x="60" y="156" font-size="15" fill="#374151">WordPress · PHP · web server</text>
-  <text x="60" y="179" font-size="15" fill="#374151">MySQL database</text>
-  <rect x="40" y="214" width="320" height="86" rx="14" fill="#fff" stroke="#16A34A" stroke-width="2"/>
-  <text x="60" y="246" font-size="17" font-weight="700" fill="#15803D">Host backup store</text>
-  <text x="60" y="272" font-size="15" fill="#374151">Dated snapshots, outside the container</text>
-  <line x1="200" y1="198" x2="200" y2="212" stroke="#C2410C" stroke-width="2.5" marker-end="url(#a)"/>
-  <rect x="420" y="60" width="200" height="120" rx="16" fill="#0F172A"/>
-  <text x="440" y="96" font-size="17" font-weight="700" fill="#fff">GitHub</text>
-  <text x="440" y="122" font-size="15" fill="#CBD5E1">Private repository</text>
-  <text x="440" y="146" font-size="15" fill="#CBD5E1">Daily · hourly on</text>
-  <text x="440" y="166" font-size="15" fill="#CBD5E1">request</text>
-  <path d="M360 140 H414" stroke="#C2410C" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
-  <rect x="420" y="220" width="200" height="100" rx="16" fill="#FFF4E5" stroke="#FDBA74" stroke-width="2"/>
-  <text x="440" y="254" font-size="17" font-weight="700" fill="#9A3412">Change monitor</text>
-  <text x="440" y="280" font-size="15" fill="#374151">Production vs.</text>
-  <text x="440" y="300" font-size="15" fill="#374151">archived copy</text>
-  <path d="M520 180 V214" stroke="#C2410C" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
-  <rect x="20" y="370" width="600" height="120" rx="18" fill="#fff" stroke="#D1D5DB" stroke-width="2" stroke-dasharray="6 6"/>
-  <text x="44" y="408" font-size="17" font-weight="700" fill="#111827">On an unauthorized change</text>
-  <text x="44" y="436" font-size="15" fill="#374151">Email to server admin + security officer → manual review</text>
-  <text x="44" y="462" font-size="15" fill="#374151">→ roll back to the last clean version</text>
-  <path d="M520 320 V364" stroke="#C2410C" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 640" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Backuper architecture: three Docker containers on a Debian VPS; backups pushed to the child GitHub repository as releases."><defs><marker id="aC2410C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#C2410C"/></marker><marker id="a2563EB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2563EB"/></marker><marker id="a16A34A" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#16A34A"/></marker><marker id="a7C3AED" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7C3AED"/></marker><marker id="aDC2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#DC2626"/></marker><marker id="a4B5563" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4B5563"/></marker></defs><rect width="680" height="640" fill="#fff"/><rect x="20" y="20" width="300" height="110" rx="12" fill="#0F172A" stroke="#0F172A" stroke-width="2"/>
+<text x="34" y="46" font-size="16" font-weight="700" fill="#fff">Base repository</text>
+<text x="34" y="68" font-size="14" fill="#CBD5E1">Blueprint source code (private)</text>
+<text x="34" y="88" font-size="14" fill="#CBD5E1">indi-engine/miramar</text>
+<rect x="360" y="20" width="300" height="110" rx="12" fill="#0F172A" stroke="#0F172A" stroke-width="2"/>
+<text x="374" y="46" font-size="16" font-weight="700" fill="#fff">Child repository</text>
+<text x="374" y="68" font-size="14" fill="#CBD5E1">Forked per client (private)</text>
+<text x="374" y="88" font-size="14" fill="#CBD5E1">Code + backups as Releases</text>
+<path d="M320 75 H354" stroke="#4B5563" stroke-width="2.4" fill="none" marker-end="url(#a4B5563)"/>
+<text x="322" y="66" font-size="13" font-weight="600" fill="#4B5563">fork</text>
+<rect x="20" y="170" width="640" height="450" rx="16" fill="#F7F8FA" stroke="#D1D5DB" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="36" y="198" font-size="17" font-weight="700" fill="#111827">VPS · Debian Linux</text>
+<text x="36" y="220" font-size="14" fill="#4B5563">Docker stack started by docker-compose.yml</text>
+<rect x="40" y="240" width="190" height="150" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+<text x="54" y="266" font-size="16" font-weight="700" fill="#1D4ED8">wp-apache</text>
+<text x="54" y="288" font-size="14" fill="#374151">WordPress</text>
+<text x="54" y="308" font-size="14" fill="#374151">Apache + PHP</text>
+<text x="54" y="328" font-size="14" fill="#374151">Certbot (HTTPS)</text>
+<text x="54" y="348" font-size="14" fill="#374151">www-data user</text>
+<rect x="245" y="240" width="190" height="150" rx="12" fill="#F0FDF4" stroke="#16A34A" stroke-width="2"/>
+<text x="259" y="266" font-size="16" font-weight="700" fill="#15803D">wp-mysql</text>
+<text x="259" y="288" font-size="14" fill="#374151">MySQL 8.0 server</text>
+<text x="259" y="308" font-size="14" fill="#374151">Imports dump.sql.gz</text>
+<text x="259" y="328" font-size="14" fill="#374151">on first start</text>
+<rect x="450" y="240" width="190" height="150" rx="12" fill="#FFF7ED" stroke="#C2410C" stroke-width="2"/>
+<text x="464" y="266" font-size="16" font-weight="700" fill="#9A3412">wp-wrapper</text>
+<text x="464" y="288" font-size="14" fill="#374151">Business logic</text>
+<text x="464" y="308" font-size="14" fill="#374151">Cron schedules</text>
+<text x="464" y="328" font-size="14" fill="#374151">Backup / restore</text>
+<text x="464" y="348" font-size="14" fill="#374151">OpenDKIM, Postfix</text>
+<path d="M230 315 H239" stroke="#4B5563" stroke-width="2.4" fill="none" marker-end="url(#a4B5563)"/>
+<path d="M450 315 H441" stroke="#4B5563" stroke-width="2.4" fill="none" marker-end="url(#a4B5563)"/>
+<rect x="40" y="420" width="600" height="82" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
+<text x="54" y="446" font-size="16" font-weight="700" fill="#6D28D9">Volumes</text>
+<text x="54" y="468" font-size="14" fill="#374151">mysql_server_data · mysql_client_binaries · letsencrypt · opendkim</text>
+<rect x="40" y="520" width="600" height="80" rx="12" fill="#fff" stroke="#D1D5DB" stroke-width="2"/>
+<text x="54" y="546" font-size="16" font-weight="700" fill="#111827">maintain/ scripts</text>
+<text x="54" y="568" font-size="14" fill="#374151">functions.sh · dump-backup.sh · uploads-backup.sh · env.sh …</text>
+<path d="M545 240 V136" stroke="#C2410C" stroke-width="2.4" fill="none" marker-end="url(#aC2410C)"/>
+<text x="505" y="160" font-size="13" font-weight="600" fill="#C2410C">push</text>
+<path d="M600 136 V234" stroke="#2563EB" stroke-width="2.4" fill="none" stroke-dasharray="6 4" marker-end="url(#a2563EB)"/>
+<text x="608" y="160" font-size="13" font-weight="600" fill="#2563EB">restore</text></svg>

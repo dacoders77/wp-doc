@@ -1,64 +1,50 @@
 ---
-title: Website Development and Cyber Security Package
+title: "Backuper manual"
 section: Prologue
 order: 1
-summary: Software Requirements Specification for an HOA website rebuild with backups, monitoring and recovery. Developer reference.
+summary: Administrator and developer manual for Backuper, v0.36.
 ---
 
-## Document
+**Administrator and Developer Manual**
 
-| Field | Value |
-|---|---|
-| Document | Software Requirements Specification |
-| Version | V.0.0.6 |
-| Date | 11/21/2024 |
-| Author | Boris B. Voinov, Indi-Engine |
-| Client | Condominium association, Miramar, FL |
-| Audience | Developers, server administrators, future service providers |
+**“BACKUPER”**  
+**THE ULTIMATE BACKUP SOFTWARE**
 
-!!! note "Published edition"
-    This is the full text of the specification. The client's name, address, phone numbers, staff names, default credentials and private file links are replaced with placeholders.
+Author: Boris B. Voinov  
+Company: Indi-Engine
 
-![Solution architecture](img/architecture.svg)
+**Version 0.36**  
+**01/23/2025**
 
-## Revision history
+Miramar, FL  
+**Revision History**
 
 | Date | Description | Author | Comments |
-|---|---|---|---|
-| 11/03/24 | Basic initial version | Boris Voinov | To be reviewed |
-| 11/12/24 | Revision | Boris Voinov | Document compiled |
-| 11/12/24 | New set of features | Pavel Perminov | Backup strategy and deployment updated |
+| ----- | ----- | ----- | ----- |
+| 11/03/24 | Basic initial version | Boris Voinov | To be reviewed  |
+| 11/12/24 | Revision  | Boris Voinov | Document compiled |
+| 12/12/24 | New set of features | Pavel Perminov | Backup strategy and deployment updated |
+|  |  |  |  |
+| 12/26/24 | Scenarios textual description | Pavel Perminov | Scenarios extended and accepted by dev |
+| 01/30/25 | Final version  | Boris Voinov, Albert Muhametov | Ready for delivery and acceptance |
 
-## Document approval
+## Document Approval
 
 The following Software Requirements Specification has been accepted and approved by the following:
 
-| Printed name | Title | Date |
-|---|---|---|
-| Client representative | Stakeholder | 11/06/24 |
-| Boris B. Voinov | CEO | 11/06/24 |
-| Pavel P. Perminov | Software dev head | 11/06/24 |
-| Juan C. Osorio | Operation manager | 11/06/24 |
+| Signature | Printed Name | Title | Date |
+| ----- | ----- | ----- | ----- |
+|  | Boris B. Voinov | CEO | 01/30/25 |
+|  | Pavel P. Perminov | Software dev head | 01/30/25 |
+|  | Albert Muhametov | Business analyst | 01/30/25 |
+|  | Juan C. Osorio | Operation manager | 01/30/25 |
 
-## Table of contents
+## Developer credentials
 
-| Section | Page |
-|---|---|
-| 1 Introduction | [Introduction](/docs/introduction/) |
-| 2 Problem | [Problem](/docs/problem/) |
-| 2.1 Cyber security audit and backend discovery report | [Security audit](/docs/security-audit/) |
-| 2.2 Access credentials document | [Access credentials](/docs/access-credentials/) |
-| 3 Solution | [Solution](/docs/solution/) |
-| 4 Disclaimer | [Disclaimer](/docs/disclaimer/) |
-| 5 Project stages | [Project stages](/docs/project-stages/) |
-| 6 Terms and definitions | [Terms and definitions](/docs/terms-and-definitions/) |
-| 7 Technology stack | [Technology stack](/docs/technology-stack/) |
-| 8.1 Website configuration | [Website configuration](/docs/website-configuration/) |
-| 8.2 Website update and content management | [Content management](/docs/content-management/) |
-| 8.3 Linux server | [Linux server](/docs/linux-server/) |
-| 8.4 GitHub code repository | [GitHub repository](/docs/github-repository/) |
-| 8.5 Backup management | [Backup management](/docs/backup-management/) |
-| 9 WordPress template and theme | [WordPress theme](/docs/wordpress-theme/) |
-| 10 Website structure and content | [Website structure](/docs/website-structure/) |
-| 10.2.1 – 10.2.11 Page specifications | [Home](/docs/page-home/), [Contact](/docs/page-contact/), [About](/docs/page-about/), [Documents](/docs/page-documents/), [Amenities](/docs/page-amenities/), [Facilities](/docs/page-facilities/), [Gallery](/docs/page-gallery/), [Login / Owners](/docs/page-login-owners/), [About v2](/docs/page-about-v2/), [Contact v2](/docs/page-contact-v2/), [Footer](/docs/page-footer/) |
-| Appendix A. Manuals | [Manuals](/docs/appendix-manuals/) |
+ZEBRA306 LLC  
+188 Grand Street Unit #167  
+New York, NY 10013  
+www.indi-engine.com  
+pavel@indi-engine.com  
+USA: +1 (305) 549-4152  
+Indonesia: +628 (234) 006-3618
