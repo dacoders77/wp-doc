@@ -3,7 +3,7 @@ Theme Name: SiteFix305
 Theme URI: https://github.com/dacoders77/wp-doc
 Description: Lightweight one-purpose theme for SiteFix305 — WordPress emergency recovery and backups. No page builder.
 Author: SiteFix305
-Version: 1.3.0
+Version: 1.3.1
 Requires at least: 6.4
 Requires PHP: 8.0
 Text Domain: wp-doc
@@ -249,22 +249,13 @@ input, textarea, button { font: inherit; }
 
 .logo__num { color: var(--amber); }
 
-/* ---------- Documentation (light, Laravel-docs style) ---------- */
+/* ---------- Documentation (dark, Laravel-docs layout) ---------- */
 body.is-docs {
-	--d-bg: #FFFFFF; --d-soft: #F7F8FA; --d-line: #E5E7EB; --d-text: #374151; --d-head: #111827;
-	--d-muted: #6B7280; --d-accent: #C2410C; --d-accent-soft: #FFF4E5; --d-code: #F3F4F6;
+	--d-bg: var(--bg); --d-soft: var(--bg-alt); --d-line: var(--line-soft); --d-text: #D5DEEC; --d-head: #FFFFFF;
+	--d-muted: var(--muted); --d-accent: var(--amber); --d-accent-soft: rgba(255,176,32,.14); --d-code: var(--surface-2);
 	--mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 	background: var(--d-bg); color: var(--d-text);
 }
-body.is-docs .site-header { background: #fff; border-bottom-color: var(--d-line); }
-body.is-docs .logo, body.is-docs .logo:hover, body.is-docs .site-header__phone { color: var(--d-head); }
-body.is-docs .logo__num { color: var(--d-accent); }
-body.is-docs .menu-btn { background: var(--d-soft); border-color: var(--d-line); }
-body.is-docs .menu-btn svg { stroke: var(--d-head); }
-body.is-docs .site-footer { background: var(--d-soft); border-top-color: var(--d-line); color: var(--d-text); }
-body.is-docs .site-footer .logo__text, body.is-docs .site-footer__cols a, body.is-docs .site-footer__cols span { color: var(--d-head); }
-body.is-docs .site-footer .muted, body.is-docs .site-footer .eyebrow--muted, body.is-docs .site-footer__legal { color: var(--d-muted); }
-body.is-docs .site-footer__legal { border-top-color: var(--d-line); }
 
 .docs-wrap { max-width: 1440px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
 .docs-bar { background: var(--d-soft); border-bottom: 1px solid var(--d-line); }
@@ -272,7 +263,7 @@ body.is-docs .site-footer__legal { border-top-color: var(--d-line); }
 .docs-bar__brand { font-family: var(--mono); font-size: 14px; font-weight: 600; color: var(--d-head); text-decoration: none; display: flex; align-items: center; gap: 8px; }
 .docs-bar__brand:hover { color: var(--d-head); }
 .docs-bar__mark { color: var(--d-accent); }
-.docs-bar__tag { font-family: var(--mono); font-size: 12px; color: var(--d-muted); border: 1px solid var(--d-line); background: #fff; border-radius: 999px; padding: 3px 10px; }
+.docs-bar__tag { font-family: var(--mono); font-size: 12px; color: var(--d-muted); border: 1px solid var(--d-line); background: var(--surface); border-radius: 999px; padding: 3px 10px; }
 
 .docs { display: grid; grid-template-columns: 264px minmax(0, 1fr) 224px; gap: 56px; padding-top: 40px; padding-bottom: 96px; align-items: start; }
 .docs-main { min-width: 0; }
@@ -280,7 +271,7 @@ body.is-docs .site-footer__legal { border-top-color: var(--d-line); }
 .docs-nav__toggle { display: none; }
 .docs-nav__box > summary { list-style: none; }
 .docs-nav__box > summary::-webkit-details-marker { display: none; }
-.docs-nav__filter { width: 100%; padding: 9px 12px; margin-bottom: 22px; background: #fff; color: var(--d-head); border: 1px solid var(--d-line); border-radius: 8px; font-size: 14px; }
+.docs-nav__filter { width: 100%; padding: 9px 12px; margin-bottom: 22px; background: var(--surface); color: var(--d-head); border: 1px solid var(--d-line); border-radius: 8px; font-size: 14px; }
 .docs-nav__filter:focus { outline: none; border-color: var(--d-accent); box-shadow: 0 0 0 3px var(--d-accent-soft); }
 .docs-nav__section { margin-bottom: 24px; }
 .docs-nav__heading { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; color: var(--d-head); margin-bottom: 8px; }
@@ -312,21 +303,21 @@ body.is-docs .site-footer__legal { border-top-color: var(--d-line); }
 .docs-body li + li { margin-top: .4em; }
 .docs-body li::marker { color: var(--d-accent); }
 .docs-body a { color: var(--d-accent); text-underline-offset: 3px; }
-.docs-body code { font-family: var(--mono); font-size: .86em; background: var(--d-code); border-radius: 5px; padding: 2px 6px; color: #9A3412; }
-.docs-body pre { background: #0F172A; border-radius: 12px; padding: 18px 20px; overflow-x: auto; line-height: 1.6; max-width: 100%; }
+.docs-body code { font-family: var(--mono); font-size: .86em; background: var(--d-code); border-radius: 5px; padding: 2px 6px; color: #FFD08A; }
+.docs-body pre { background: #070F1C; border: 1px solid var(--line-soft); border-radius: 12px; padding: 18px 20px; overflow-x: auto; line-height: 1.6; max-width: 100%; }
 .docs-body pre code { background: none; padding: 0; color: #E2E8F0; font-size: 13.5px; }
 .docs-body blockquote { margin: 0; padding: 2px 0 2px 18px; border-left: 3px solid var(--d-line); color: var(--d-muted); }
-.docs-body img { max-width: 100%; height: auto; display: block; border: 1px solid var(--d-line); border-radius: 14px; background: #fff; }
+.docs-body img { max-width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
 .docs-body figure, .docs-body p:has(> img:only-child) { margin: 1.8em 0; }
 .docs-body .table-wrap { overflow-x: auto; border: 1px solid var(--d-line); border-radius: 12px; -webkit-overflow-scrolling: touch; }
 .docs-body table { width: 100%; border-collapse: collapse; font-size: 14.5px; line-height: 1.55; }
 .docs-body th { text-align: left; background: var(--d-soft); color: var(--d-head); font-weight: 700; white-space: nowrap; }
 .docs-body th, .docs-body td { padding: 10px 14px; border-bottom: 1px solid var(--d-line); vertical-align: top; }
 .docs-body tr:last-child td { border-bottom: 0; }
-.docs-body .admonition { border: 1px solid #FED7AA; background: var(--d-accent-soft); border-radius: 12px; padding: 14px 18px; }
+.docs-body .admonition { border: 1px solid rgba(255,176,32,.4); background: var(--d-accent-soft); border-radius: 12px; padding: 14px 18px; }
 .docs-body .admonition-title { font-family: var(--mono); font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--d-accent); margin: 0 0 4px; }
-.docs-body .admonition.note, .docs-body .admonition.tip { border-color: #BFDBFE; background: #EFF6FF; }
-.docs-body .admonition.note .admonition-title, .docs-body .admonition.tip .admonition-title { color: #1D4ED8; }
+.docs-body .admonition.note, .docs-body .admonition.tip { border-color: #2A4A80; background: #12233F; }
+.docs-body .admonition.note .admonition-title, .docs-body .admonition.tip .admonition-title { color: #8DB4FF; }
 .docs-body .admonition > * + * { margin-top: .5em; }
 
 .docs-pager { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 64px; max-width: 800px; }
@@ -352,7 +343,3 @@ body.is-docs .site-footer__legal { border-top-color: var(--d-line); }
 	.docs-pager__link--next { grid-column: auto; }
 	.docs-bar__tag { display: none; }
 }
-body.is-docs .menu { background: #fff; border-color: var(--d-line); box-shadow: 0 20px 48px rgba(17,24,39,.14); }
-body.is-docs .menu a:not(.btn) { color: var(--d-head); }
-body.is-docs .menu a:not(.btn):hover { background: var(--d-soft); }
-body.is-docs .menu__label { color: var(--d-muted); border-top-color: var(--d-line); }

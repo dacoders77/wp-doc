@@ -1,33 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 600" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="docker-compose up: docker-compose.yml builds each container from its Dockerfile, passes environment variables from .env, mounts volumes, runs custom-entrypoint.sh then the original entrypoint."><defs><marker id="aC2410C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#C2410C"/></marker><marker id="a2563EB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2563EB"/></marker><marker id="a16A34A" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#16A34A"/></marker><marker id="a7C3AED" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7C3AED"/></marker><marker id="aDC2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#DC2626"/></marker><marker id="a4B5563" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4B5563"/></marker></defs><rect width="680" height="600" fill="#fff"/><rect x="190" y="20" width="300" height="70" rx="12" fill="#0F172A" stroke="#0F172A" stroke-width="2"/>
-<text x="204" y="46" font-size="16" font-weight="700" fill="#fff">docker-compose up --build</text>
-<path d="M340 90 V116" stroke="#4B5563" stroke-width="2.4" fill="none" marker-end="url(#a4B5563)"/>
-<rect x="190" y="120" width="300" height="70" rx="12" fill="#fff" stroke="#D1D5DB" stroke-width="2"/>
-<text x="204" y="146" font-size="16" font-weight="700" fill="#111827">docker-compose.yml</text>
-<text x="204" y="168" font-size="14" fill="#374151">3 services</text>
-<path d="M340 190 V216" stroke="#4B5563" stroke-width="2.4" fill="none" marker-end="url(#a4B5563)"/>
-<rect x="20" y="220" width="200" height="140" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
-<text x="34" y="246" font-size="16" font-weight="700" fill="#1D4ED8">Dockerfile</text>
-<text x="34" y="268" font-size="14" fill="#374151">Update Linux</text>
-<text x="34" y="288" font-size="14" fill="#374151">Install tools</text>
-<text x="34" y="308" font-size="14" fill="#374151">(Python, Certbot,</text>
-<text x="34" y="328" font-size="14" fill="#374151">OpenDKIM…)</text>
-<rect x="240" y="220" width="200" height="140" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
-<text x="254" y="246" font-size="16" font-weight="700" fill="#6D28D9">Environment</text>
-<text x="254" y="268" font-size="14" fill="#374151">Variables from .env</text>
-<text x="254" y="288" font-size="14" fill="#374151">DOC: ${DOC}</text>
-<text x="254" y="308" font-size="14" fill="#374151">TIMEZONE, APP_ENV…</text>
-<rect x="460" y="220" width="200" height="140" rx="12" fill="#F0FDF4" stroke="#16A34A" stroke-width="2"/>
-<text x="474" y="246" font-size="16" font-weight="700" fill="#15803D">Volumes</text>
-<text x="474" y="268" font-size="14" fill="#374151">Named volumes</text>
-<text x="474" y="288" font-size="14" fill="#374151">+ bind mounts</text>
-<text x="474" y="308" font-size="14" fill="#374151">per container</text>
-<path d="M220 290 H234" stroke="#4B5563" stroke-width="2.4" fill="none" marker-end="url(#a4B5563)"/>
-<path d="M440 290 H454" stroke="#4B5563" stroke-width="2.4" fill="none" marker-end="url(#a4B5563)"/>
-<rect x="140" y="400" width="400" height="70" rx="12" fill="#FFF7ED" stroke="#C2410C" stroke-width="2"/>
-<text x="154" y="426" font-size="16" font-weight="700" fill="#9A3412">custom-entrypoint.sh</text>
-<text x="154" y="448" font-size="14" fill="#374151">compose/&lt;container&gt;/docker-entrypoint.sh</text>
-<path d="M560 360 V380 H340 V394" stroke="#4B5563" stroke-width="2.4" fill="none" marker-end="url(#a4B5563)"/>
-<path d="M340 470 V496" stroke="#4B5563" stroke-width="2.4" fill="none" marker-end="url(#a4B5563)"/>
-<rect x="140" y="500" width="400" height="70" rx="12" fill="#fff" stroke="#D1D5DB" stroke-width="2"/>
-<text x="154" y="526" font-size="16" font-weight="700" fill="#111827">Original image entrypoint</text>
-<text x="154" y="548" font-size="14" fill="#374151">WordPress / MySQL starts</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 600" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="docker-compose up: docker-compose.yml builds each container from its Dockerfile, passes environment variables from .env, mounts volumes, runs custom-entrypoint.sh then the original entrypoint."><defs><marker id="aFFB020" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FFB020"/></marker><marker id="a5B8DEF" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5B8DEF"/></marker><marker id="a3DBE78" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3DBE78"/></marker><marker id="aA78BFA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#A78BFA"/></marker><marker id="aF87171" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#F87171"/></marker><marker id="aAEBBD0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#AEBBD0"/></marker></defs><rect width="680" height="600" fill="#0B1526"/><rect x="190" y="20" width="300" height="70" rx="12" fill="#070F1C" stroke="#2A3D60" stroke-width="2"/>
+<text x="204" y="46" font-size="16" font-weight="700" fill="#FFB020">docker-compose up --build</text>
+<path d="M340 90 V116" stroke="#AEBBD0" stroke-width="2.4" fill="none" marker-end="url(#aAEBBD0)"/>
+<rect x="190" y="120" width="300" height="70" rx="12" fill="#14223A" stroke="#2A3D60" stroke-width="2"/>
+<text x="204" y="146" font-size="16" font-weight="700" fill="#FFFFFF">docker-compose.yml</text>
+<text x="204" y="168" font-size="14" fill="#D5DEEC">3 services</text>
+<path d="M340 190 V216" stroke="#AEBBD0" stroke-width="2.4" fill="none" marker-end="url(#aAEBBD0)"/>
+<rect x="20" y="220" width="200" height="140" rx="12" fill="#13254A" stroke="#5B8DEF" stroke-width="2"/>
+<text x="34" y="246" font-size="16" font-weight="700" fill="#8DB4FF">Dockerfile</text>
+<text x="34" y="268" font-size="14" fill="#D5DEEC">Update Linux</text>
+<text x="34" y="288" font-size="14" fill="#D5DEEC">Install tools</text>
+<text x="34" y="308" font-size="14" fill="#D5DEEC">(Python, Certbot,</text>
+<text x="34" y="328" font-size="14" fill="#D5DEEC">OpenDKIM…)</text>
+<rect x="240" y="220" width="200" height="140" rx="12" fill="#241B44" stroke="#A78BFA" stroke-width="2"/>
+<text x="254" y="246" font-size="16" font-weight="700" fill="#C4B5FD">Environment</text>
+<text x="254" y="268" font-size="14" fill="#D5DEEC">Variables from .env</text>
+<text x="254" y="288" font-size="14" fill="#D5DEEC">DOC: ${DOC}</text>
+<text x="254" y="308" font-size="14" fill="#D5DEEC">TIMEZONE, APP_ENV…</text>
+<rect x="460" y="220" width="200" height="140" rx="12" fill="#11301F" stroke="#3DBE78" stroke-width="2"/>
+<text x="474" y="246" font-size="16" font-weight="700" fill="#5BE08F">Volumes</text>
+<text x="474" y="268" font-size="14" fill="#D5DEEC">Named volumes</text>
+<text x="474" y="288" font-size="14" fill="#D5DEEC">+ bind mounts</text>
+<text x="474" y="308" font-size="14" fill="#D5DEEC">per container</text>
+<path d="M220 290 H234" stroke="#AEBBD0" stroke-width="2.4" fill="none" marker-end="url(#aAEBBD0)"/>
+<path d="M440 290 H454" stroke="#AEBBD0" stroke-width="2.4" fill="none" marker-end="url(#aAEBBD0)"/>
+<rect x="140" y="400" width="400" height="70" rx="12" fill="#33260E" stroke="#FFB020" stroke-width="2"/>
+<text x="154" y="426" font-size="16" font-weight="700" fill="#FFC651">custom-entrypoint.sh</text>
+<text x="154" y="448" font-size="14" fill="#D5DEEC">compose/&lt;container&gt;/docker-entrypoint.sh</text>
+<path d="M560 360 V380 H340 V394" stroke="#AEBBD0" stroke-width="2.4" fill="none" marker-end="url(#aAEBBD0)"/>
+<path d="M340 470 V496" stroke="#AEBBD0" stroke-width="2.4" fill="none" marker-end="url(#aAEBBD0)"/>
+<rect x="140" y="500" width="400" height="70" rx="12" fill="#14223A" stroke="#2A3D60" stroke-width="2"/>
+<text x="154" y="526" font-size="16" font-weight="700" fill="#FFFFFF">Original image entrypoint</text>
+<text x="154" y="548" font-size="14" fill="#D5DEEC">WordPress / MySQL starts</text></svg>

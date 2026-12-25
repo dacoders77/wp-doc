@@ -1,45 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 720" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="HTTPS: Certbot in wp-apache passes the http-01 challenge for LETS_ENCRYPT_DOMAIN; cron renews. Email: DKIM keys for EMAIL_SENDER_DOMAIN are generated and their DNS records must be added at the registrar."><defs><marker id="aC2410C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#C2410C"/></marker><marker id="a2563EB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2563EB"/></marker><marker id="a16A34A" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#16A34A"/></marker><marker id="a7C3AED" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7C3AED"/></marker><marker id="aDC2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#DC2626"/></marker><marker id="a4B5563" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4B5563"/></marker></defs><rect width="680" height="720" fill="#fff"/><text x="20" y="30" font-size="18" font-weight="700" fill="#111827" text-anchor="start">HTTPS certificate</text>
-<rect x="20" y="45" width="300" height="90" rx="12" fill="#fff" stroke="#D1D5DB" stroke-width="2"/>
-<text x="34" y="71" font-size="16" font-weight="700" fill="#111827">.env</text>
-<text x="34" y="93" font-size="14" font-family="JetBrains Mono, Consolas, monospace" fill="#374151">LETS_ENCRYPT_DOMAIN=</text>
-<text x="34" y="113" font-size="14" font-family="JetBrains Mono, Consolas, monospace" fill="#374151">site must answer on HTTP first</text>
-<rect x="360" y="45" width="300" height="90" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
-<text x="374" y="71" font-size="16" font-weight="700" fill="#1D4ED8">wp-apache start</text>
-<text x="374" y="93" font-size="14" fill="#374151">Certbot, apache plugin</text>
-<path d="M320 90 H354" stroke="#2563EB" stroke-width="2.4" fill="none" marker-end="url(#a2563EB)"/>
-<rect x="360" y="165" width="300" height="100" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
-<text x="374" y="191" font-size="16" font-weight="700" fill="#1D4ED8">http-01 challenge</text>
-<text x="374" y="213" font-size="14" fill="#374151">File placed on the web server</text>
-<text x="374" y="233" font-size="14" fill="#374151">Let's Encrypt fetches it</text>
-<path d="M510 135 V159" stroke="#2563EB" stroke-width="2.4" fill="none" marker-end="url(#a2563EB)"/>
-<rect x="20" y="165" width="300" height="100" rx="12" fill="#FFF7ED" stroke="#C2410C" stroke-width="2"/>
-<text x="34" y="191" font-size="16" font-weight="700" fill="#9A3412">DNS A record</text>
-<text x="34" y="213" font-size="14" fill="#374151">Domain → VPS IP</text>
-<text x="34" y="233" font-size="14" fill="#374151">www.site ≠ site</text>
-<path d="M360 215 H326" stroke="#C2410C" stroke-width="2.4" fill="none" marker-end="url(#aC2410C)"/>
-<text x="330" y="205" font-size="13" font-weight="600" fill="#C2410C">checks</text>
-<rect x="360" y="295" width="300" height="90" rx="12" fill="#F0FDF4" stroke="#16A34A" stroke-width="2"/>
-<text x="374" y="321" font-size="16" font-weight="700" fill="#15803D">Certificate saved</text>
-<text x="374" y="343" font-size="14" fill="#374151">letsencrypt volume</text>
-<text x="374" y="363" font-size="14" fill="#374151">cron renews before expiry</text>
-<path d="M510 265 V289" stroke="#16A34A" stroke-width="2.4" fill="none" marker-end="url(#a16A34A)"/>
-<text x="20" y="440" font-size="18" font-weight="700" fill="#111827" text-anchor="start">Email signing (DKIM)</text>
-<rect x="20" y="455" width="300" height="90" rx="12" fill="#fff" stroke="#D1D5DB" stroke-width="2"/>
-<text x="34" y="481" font-size="16" font-weight="700" fill="#111827">.env</text>
-<text x="34" y="503" font-size="14" font-family="JetBrains Mono, Consolas, monospace" fill="#374151">EMAIL_SENDER_DOMAIN=</text>
-<text x="34" y="523" font-size="14" font-family="JetBrains Mono, Consolas, monospace" fill="#374151">empty → LETS_ENCRYPT_DOMAIN</text>
-<rect x="360" y="455" width="300" height="90" rx="12" fill="#FFF7ED" stroke="#C2410C" stroke-width="2"/>
-<text x="374" y="481" font-size="16" font-weight="700" fill="#9A3412">wp-wrapper</text>
-<text x="374" y="503" font-size="14" fill="#374151">OpenDKIM generates keys</text>
-<text x="374" y="523" font-size="14" fill="#374151">opendkim volume</text>
-<path d="M320 500 H354" stroke="#C2410C" stroke-width="2.4" fill="none" marker-end="url(#aC2410C)"/>
-<rect x="360" y="575" width="300" height="120" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
-<text x="374" y="601" font-size="16" font-weight="700" fill="#6D28D9">DNS records printed</text>
-<text x="374" y="623" font-size="14" fill="#374151">Copy them to the DNS</text>
-<text x="374" y="643" font-size="14" fill="#374151">(e.g. GoDaddy) TXT records</text>
-<path d="M510 545 V569" stroke="#C2410C" stroke-width="2.4" fill="none" marker-end="url(#aC2410C)"/>
-<rect x="20" y="575" width="300" height="120" rx="12" fill="#F0FDF4" stroke="#16A34A" stroke-width="2"/>
-<text x="34" y="601" font-size="16" font-weight="700" fill="#15803D">Postfix sends mail</text>
-<text x="34" y="623" font-size="14" fill="#374151">Signed messages</text>
-<text x="34" y="643" font-size="14" fill="#374151">not marked as spam</text>
-<path d="M360 635 H326" stroke="#16A34A" stroke-width="2.4" fill="none" marker-end="url(#a16A34A)"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 720" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="HTTPS: Certbot in wp-apache passes the http-01 challenge for LETS_ENCRYPT_DOMAIN; cron renews. Email: DKIM keys for EMAIL_SENDER_DOMAIN are generated and their DNS records must be added at the registrar."><defs><marker id="aFFB020" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FFB020"/></marker><marker id="a5B8DEF" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5B8DEF"/></marker><marker id="a3DBE78" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3DBE78"/></marker><marker id="aA78BFA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#A78BFA"/></marker><marker id="aF87171" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#F87171"/></marker><marker id="aAEBBD0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#AEBBD0"/></marker></defs><rect width="680" height="720" fill="#0B1526"/><text x="20" y="30" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start">HTTPS certificate</text>
+<rect x="20" y="45" width="300" height="90" rx="12" fill="#14223A" stroke="#2A3D60" stroke-width="2"/>
+<text x="34" y="71" font-size="16" font-weight="700" fill="#FFFFFF">.env</text>
+<text x="34" y="93" font-size="14" font-family="JetBrains Mono, Consolas, monospace" fill="#D5DEEC">LETS_ENCRYPT_DOMAIN=</text>
+<text x="34" y="113" font-size="14" font-family="JetBrains Mono, Consolas, monospace" fill="#D5DEEC">site must answer on HTTP first</text>
+<rect x="360" y="45" width="300" height="90" rx="12" fill="#13254A" stroke="#5B8DEF" stroke-width="2"/>
+<text x="374" y="71" font-size="16" font-weight="700" fill="#8DB4FF">wp-apache start</text>
+<text x="374" y="93" font-size="14" fill="#D5DEEC">Certbot, apache plugin</text>
+<path d="M320 90 H354" stroke="#5B8DEF" stroke-width="2.4" fill="none" marker-end="url(#a5B8DEF)"/>
+<rect x="360" y="165" width="300" height="100" rx="12" fill="#13254A" stroke="#5B8DEF" stroke-width="2"/>
+<text x="374" y="191" font-size="16" font-weight="700" fill="#8DB4FF">http-01 challenge</text>
+<text x="374" y="213" font-size="14" fill="#D5DEEC">File placed on the web server</text>
+<text x="374" y="233" font-size="14" fill="#D5DEEC">Let's Encrypt fetches it</text>
+<path d="M510 135 V159" stroke="#5B8DEF" stroke-width="2.4" fill="none" marker-end="url(#a5B8DEF)"/>
+<rect x="20" y="165" width="300" height="100" rx="12" fill="#33260E" stroke="#FFB020" stroke-width="2"/>
+<text x="34" y="191" font-size="16" font-weight="700" fill="#FFC651">DNS A record</text>
+<text x="34" y="213" font-size="14" fill="#D5DEEC">Domain → VPS IP</text>
+<text x="34" y="233" font-size="14" fill="#D5DEEC">www.site ≠ site</text>
+<path d="M360 215 H326" stroke="#FFB020" stroke-width="2.4" fill="none" marker-end="url(#aFFB020)"/>
+<text x="330" y="205" font-size="13" font-weight="600" fill="#FFB020">checks</text>
+<rect x="360" y="295" width="300" height="90" rx="12" fill="#11301F" stroke="#3DBE78" stroke-width="2"/>
+<text x="374" y="321" font-size="16" font-weight="700" fill="#5BE08F">Certificate saved</text>
+<text x="374" y="343" font-size="14" fill="#D5DEEC">letsencrypt volume</text>
+<text x="374" y="363" font-size="14" fill="#D5DEEC">cron renews before expiry</text>
+<path d="M510 265 V289" stroke="#3DBE78" stroke-width="2.4" fill="none" marker-end="url(#a3DBE78)"/>
+<text x="20" y="440" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start">Email signing (DKIM)</text>
+<rect x="20" y="455" width="300" height="90" rx="12" fill="#14223A" stroke="#2A3D60" stroke-width="2"/>
+<text x="34" y="481" font-size="16" font-weight="700" fill="#FFFFFF">.env</text>
+<text x="34" y="503" font-size="14" font-family="JetBrains Mono, Consolas, monospace" fill="#D5DEEC">EMAIL_SENDER_DOMAIN=</text>
+<text x="34" y="523" font-size="14" font-family="JetBrains Mono, Consolas, monospace" fill="#D5DEEC">empty → LETS_ENCRYPT_DOMAIN</text>
+<rect x="360" y="455" width="300" height="90" rx="12" fill="#33260E" stroke="#FFB020" stroke-width="2"/>
+<text x="374" y="481" font-size="16" font-weight="700" fill="#FFC651">wp-wrapper</text>
+<text x="374" y="503" font-size="14" fill="#D5DEEC">OpenDKIM generates keys</text>
+<text x="374" y="523" font-size="14" fill="#D5DEEC">opendkim volume</text>
+<path d="M320 500 H354" stroke="#FFB020" stroke-width="2.4" fill="none" marker-end="url(#aFFB020)"/>
+<rect x="360" y="575" width="300" height="120" rx="12" fill="#241B44" stroke="#A78BFA" stroke-width="2"/>
+<text x="374" y="601" font-size="16" font-weight="700" fill="#C4B5FD">DNS records printed</text>
+<text x="374" y="623" font-size="14" fill="#D5DEEC">Copy them to the DNS</text>
+<text x="374" y="643" font-size="14" fill="#D5DEEC">(e.g. GoDaddy) TXT records</text>
+<path d="M510 545 V569" stroke="#FFB020" stroke-width="2.4" fill="none" marker-end="url(#aFFB020)"/>
+<rect x="20" y="575" width="300" height="120" rx="12" fill="#11301F" stroke="#3DBE78" stroke-width="2"/>
+<text x="34" y="601" font-size="16" font-weight="700" fill="#5BE08F">Postfix sends mail</text>
+<text x="34" y="623" font-size="14" fill="#D5DEEC">Signed messages</text>
+<text x="34" y="643" font-size="14" fill="#D5DEEC">not marked as spam</text>
+<path d="M360 635 H326" stroke="#3DBE78" stroke-width="2.4" fill="none" marker-end="url(#a3DBE78)"/></svg>

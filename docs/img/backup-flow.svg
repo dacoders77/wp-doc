@@ -1,53 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 760" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Backup flow: cron in wp-wrapper dumps the database and zips uploads, then uploads both as assets of a GitHub release. Restore downloads and imports them."><defs><marker id="aC2410C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#C2410C"/></marker><marker id="a2563EB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2563EB"/></marker><marker id="a16A34A" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#16A34A"/></marker><marker id="a7C3AED" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7C3AED"/></marker><marker id="aDC2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#DC2626"/></marker><marker id="a4B5563" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4B5563"/></marker></defs><rect width="680" height="760" fill="#fff"/><text x="20" y="30" font-size="18" font-weight="700" fill="#111827" text-anchor="start">Backup</text>
-<rect x="20" y="45" width="200" height="90" rx="12" fill="#FFF7ED" stroke="#C2410C" stroke-width="2"/>
-<text x="34" y="71" font-size="16" font-weight="700" fill="#9A3412">Cron / source backup</text>
-<text x="34" y="93" font-size="14" fill="#374151">in wp-wrapper</text>
-<rect x="240" y="45" width="200" height="90" rx="12" fill="#F0FDF4" stroke="#16A34A" stroke-width="2"/>
-<text x="254" y="71" font-size="16" font-weight="700" fill="#15803D">Database dump</text>
-<text x="254" y="93" font-size="14" fill="#374151">mysqldump via</text>
-<text x="254" y="113" font-size="14" fill="#374151">mysql_client_binaries</text>
-<rect x="460" y="45" width="200" height="90" rx="12" fill="#F0FDF4" stroke="#16A34A" stroke-width="2"/>
-<text x="474" y="71" font-size="16" font-weight="700" fill="#15803D">Uploads archive</text>
-<text x="474" y="93" font-size="14" fill="#374151">wp-content/uploads</text>
-<text x="474" y="113" font-size="14" fill="#374151">→ uploads.zip</text>
-<path d="M220 90 H234" stroke="#C2410C" stroke-width="2.4" fill="none" marker-end="url(#aC2410C)"/>
-<path d="M440 90 H454" stroke="#C2410C" stroke-width="2.4" fill="none" marker-end="url(#aC2410C)"/>
-<rect x="140" y="175" width="400" height="120" rx="12" fill="#0F172A" stroke="#0F172A" stroke-width="2"/>
-<text x="154" y="201" font-size="16" font-weight="700" fill="#fff">GitHub release (child repo)</text>
-<text x="154" y="223" font-size="14" fill="#CBD5E1">Tag e.g. pd0 · Production · D0 · date</text>
-<text x="154" y="243" font-size="14" fill="#CBD5E1">Assets: dump.sql.gz, uploads.zip,</text>
-<text x="154" y="263" font-size="14" fill="#CBD5E1">source code (zip, tar.gz)</text>
-<path d="M340 135 V169" stroke="#C2410C" stroke-width="2.4" fill="none" marker-end="url(#aC2410C)"/>
-<text x="348" y="158" font-size="13" font-weight="600" fill="#C2410C">push</text>
-<text x="20" y="345" font-size="18" font-weight="700" fill="#111827" text-anchor="start">Restore</text>
-<rect x="20" y="360" width="200" height="100" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
-<text x="34" y="386" font-size="16" font-weight="700" fill="#1D4ED8">source restore</text>
-<text x="34" y="408" font-size="14" fill="#374151">List backups loaded</text>
-<text x="34" y="428" font-size="14" fill="#374151">from GitHub</text>
-<rect x="240" y="360" width="200" height="100" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
-<text x="254" y="386" font-size="16" font-weight="700" fill="#1D4ED8">Choose with ↑ ↓</text>
-<text x="254" y="408" font-size="14" fill="#374151">Enter to confirm</text>
-<text x="254" y="428" font-size="14" fill="#374151">Ctrl+C to cancel</text>
-<rect x="460" y="360" width="200" height="100" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
-<text x="474" y="386" font-size="16" font-weight="700" fill="#1D4ED8">Download</text>
-<text x="474" y="408" font-size="14" fill="#374151">dump.sql.gz and</text>
-<text x="474" y="428" font-size="14" fill="#374151">uploads.zip into data/</text>
-<path d="M220 410 H234" stroke="#2563EB" stroke-width="2.4" fill="none" marker-end="url(#a2563EB)"/>
-<path d="M440 410 H454" stroke="#2563EB" stroke-width="2.4" fill="none" marker-end="url(#a2563EB)"/>
-<path d="M340 295 V354" stroke="#2563EB" stroke-width="2.4" fill="none" stroke-dasharray="6 4" marker-end="url(#a2563EB)"/>
-<text x="348" y="330" font-size="13" font-weight="600" fill="#2563EB">read</text>
-<rect x="20" y="500" width="310" height="100" rx="12" fill="#F0FDF4" stroke="#16A34A" stroke-width="2"/>
-<text x="34" y="526" font-size="16" font-weight="700" fill="#15803D">Import into MySQL</text>
-<text x="34" y="548" font-size="14" fill="#374151">dump.sql.gz → wp-mysql</text>
-<rect x="350" y="500" width="310" height="100" rx="12" fill="#F0FDF4" stroke="#16A34A" stroke-width="2"/>
-<text x="364" y="526" font-size="16" font-weight="700" fill="#15803D">Unzip uploads</text>
-<text x="364" y="548" font-size="14" fill="#374151">→ wordpress/wp-content/uploads/</text>
-<text x="364" y="568" font-size="14" fill="#374151">make writable for WordPress</text>
-<path d="M560 460 V494" stroke="#2563EB" stroke-width="2.4" fill="none" marker-end="url(#a2563EB)"/>
-<path d="M560 460 C560 480 175 470 175 494" stroke="#2563EB" stroke-width="2.4" fill="none" marker-end="url(#a2563EB)"/>
-<rect x="140" y="640" width="400" height="90" rx="12" fill="#fff" stroke="#D1D5DB" stroke-width="2"/>
-<text x="154" y="666" font-size="16" font-weight="700" fill="#111827">Site restored</text>
-<text x="154" y="688" font-size="14" fill="#374151">Code, database and uploads</text>
-<text x="154" y="708" font-size="14" fill="#374151">from the chosen backup</text>
-<path d="M175 600 V634" stroke="#16A34A" stroke-width="2.4" fill="none" marker-end="url(#a16A34A)"/>
-<path d="M505 600 V634" stroke="#16A34A" stroke-width="2.4" fill="none" marker-end="url(#a16A34A)"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 760" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Backup flow: cron in wp-wrapper dumps the database and zips uploads, then uploads both as assets of a GitHub release. Restore downloads and imports them."><defs><marker id="aFFB020" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FFB020"/></marker><marker id="a5B8DEF" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5B8DEF"/></marker><marker id="a3DBE78" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3DBE78"/></marker><marker id="aA78BFA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#A78BFA"/></marker><marker id="aF87171" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#F87171"/></marker><marker id="aAEBBD0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#AEBBD0"/></marker></defs><rect width="680" height="760" fill="#0B1526"/><text x="20" y="30" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start">Backup</text>
+<rect x="20" y="45" width="200" height="90" rx="12" fill="#33260E" stroke="#FFB020" stroke-width="2"/>
+<text x="34" y="71" font-size="16" font-weight="700" fill="#FFC651">Cron / source backup</text>
+<text x="34" y="93" font-size="14" fill="#D5DEEC">in wp-wrapper</text>
+<rect x="240" y="45" width="200" height="90" rx="12" fill="#11301F" stroke="#3DBE78" stroke-width="2"/>
+<text x="254" y="71" font-size="16" font-weight="700" fill="#5BE08F">Database dump</text>
+<text x="254" y="93" font-size="14" fill="#D5DEEC">mysqldump via</text>
+<text x="254" y="113" font-size="14" fill="#D5DEEC">mysql_client_binaries</text>
+<rect x="460" y="45" width="200" height="90" rx="12" fill="#11301F" stroke="#3DBE78" stroke-width="2"/>
+<text x="474" y="71" font-size="16" font-weight="700" fill="#5BE08F">Uploads archive</text>
+<text x="474" y="93" font-size="14" fill="#D5DEEC">wp-content/uploads</text>
+<text x="474" y="113" font-size="14" fill="#D5DEEC">→ uploads.zip</text>
+<path d="M220 90 H234" stroke="#FFB020" stroke-width="2.4" fill="none" marker-end="url(#aFFB020)"/>
+<path d="M440 90 H454" stroke="#FFB020" stroke-width="2.4" fill="none" marker-end="url(#aFFB020)"/>
+<rect x="140" y="175" width="400" height="120" rx="12" fill="#070F1C" stroke="#2A3D60" stroke-width="2"/>
+<text x="154" y="201" font-size="16" font-weight="700" fill="#FFB020">GitHub release (child repo)</text>
+<text x="154" y="223" font-size="14" fill="#AEBBD0">Tag e.g. pd0 · Production · D0 · date</text>
+<text x="154" y="243" font-size="14" fill="#AEBBD0">Assets: dump.sql.gz, uploads.zip,</text>
+<text x="154" y="263" font-size="14" fill="#AEBBD0">source code (zip, tar.gz)</text>
+<path d="M340 135 V169" stroke="#FFB020" stroke-width="2.4" fill="none" marker-end="url(#aFFB020)"/>
+<text x="348" y="158" font-size="13" font-weight="600" fill="#FFB020">push</text>
+<text x="20" y="345" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start">Restore</text>
+<rect x="20" y="360" width="200" height="100" rx="12" fill="#13254A" stroke="#5B8DEF" stroke-width="2"/>
+<text x="34" y="386" font-size="16" font-weight="700" fill="#8DB4FF">source restore</text>
+<text x="34" y="408" font-size="14" fill="#D5DEEC">List backups loaded</text>
+<text x="34" y="428" font-size="14" fill="#D5DEEC">from GitHub</text>
+<rect x="240" y="360" width="200" height="100" rx="12" fill="#13254A" stroke="#5B8DEF" stroke-width="2"/>
+<text x="254" y="386" font-size="16" font-weight="700" fill="#8DB4FF">Choose with ↑ ↓</text>
+<text x="254" y="408" font-size="14" fill="#D5DEEC">Enter to confirm</text>
+<text x="254" y="428" font-size="14" fill="#D5DEEC">Ctrl+C to cancel</text>
+<rect x="460" y="360" width="200" height="100" rx="12" fill="#13254A" stroke="#5B8DEF" stroke-width="2"/>
+<text x="474" y="386" font-size="16" font-weight="700" fill="#8DB4FF">Download</text>
+<text x="474" y="408" font-size="14" fill="#D5DEEC">dump.sql.gz and</text>
+<text x="474" y="428" font-size="14" fill="#D5DEEC">uploads.zip into data/</text>
+<path d="M220 410 H234" stroke="#5B8DEF" stroke-width="2.4" fill="none" marker-end="url(#a5B8DEF)"/>
+<path d="M440 410 H454" stroke="#5B8DEF" stroke-width="2.4" fill="none" marker-end="url(#a5B8DEF)"/>
+<path d="M340 295 V354" stroke="#5B8DEF" stroke-width="2.4" fill="none" stroke-dasharray="6 4" marker-end="url(#a5B8DEF)"/>
+<text x="348" y="330" font-size="13" font-weight="600" fill="#5B8DEF">read</text>
+<rect x="20" y="500" width="310" height="100" rx="12" fill="#11301F" stroke="#3DBE78" stroke-width="2"/>
+<text x="34" y="526" font-size="16" font-weight="700" fill="#5BE08F">Import into MySQL</text>
+<text x="34" y="548" font-size="14" fill="#D5DEEC">dump.sql.gz → wp-mysql</text>
+<rect x="350" y="500" width="310" height="100" rx="12" fill="#11301F" stroke="#3DBE78" stroke-width="2"/>
+<text x="364" y="526" font-size="16" font-weight="700" fill="#5BE08F">Unzip uploads</text>
+<text x="364" y="548" font-size="14" fill="#D5DEEC">→ wordpress/wp-content/uploads/</text>
+<text x="364" y="568" font-size="14" fill="#D5DEEC">make writable for WordPress</text>
+<path d="M560 460 V494" stroke="#5B8DEF" stroke-width="2.4" fill="none" marker-end="url(#a5B8DEF)"/>
+<path d="M560 460 C560 480 175 470 175 494" stroke="#5B8DEF" stroke-width="2.4" fill="none" marker-end="url(#a5B8DEF)"/>
+<rect x="140" y="640" width="400" height="90" rx="12" fill="#14223A" stroke="#2A3D60" stroke-width="2"/>
+<text x="154" y="666" font-size="16" font-weight="700" fill="#FFFFFF">Site restored</text>
+<text x="154" y="688" font-size="14" fill="#D5DEEC">Code, database and uploads</text>
+<text x="154" y="708" font-size="14" fill="#D5DEEC">from the chosen backup</text>
+<path d="M175 600 V634" stroke="#3DBE78" stroke-width="2.4" fill="none" marker-end="url(#a3DBE78)"/>
+<path d="M505 600 V634" stroke="#3DBE78" stroke-width="2.4" fill="none" marker-end="url(#a3DBE78)"/></svg>

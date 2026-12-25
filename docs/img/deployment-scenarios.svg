@@ -1,74 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 700" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Four deployment scenarios: initial deployment, migration, hard copy restore and development."><defs><marker id="aC2410C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#C2410C"/></marker><marker id="a2563EB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2563EB"/></marker><marker id="a16A34A" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#16A34A"/></marker><marker id="a7C3AED" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7C3AED"/></marker><marker id="aDC2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#DC2626"/></marker><marker id="a4B5563" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4B5563"/></marker></defs><rect width="680" height="700" fill="#fff"/><text x="20" y="38" font-size="16" font-weight="700" fill="#1D4ED8" text-anchor="start">4.1 Initial deployment</text>
-<rect x="20" y="52" width="148" height="100" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
-<text x="34" y="78" font-size="16" font-weight="700" fill="#1D4ED8">1</text>
-<text x="34" y="102" font-size="14" font-weight="400" fill="#374151" text-anchor="start">Fork base →</text>
-<text x="34" y="121" font-size="14" font-weight="400" fill="#374151" text-anchor="start">child repo</text>
-<path d="M168 102 H182" stroke="#2563EB" stroke-width="2.4" fill="none" marker-end="url(#a2563EB)"/>
-<rect x="186" y="52" width="148" height="100" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
-<text x="200" y="78" font-size="16" font-weight="700" fill="#1D4ED8">2</text>
-<text x="200" y="102" font-size="14" font-weight="400" fill="#374151" text-anchor="start">git clone</text>
-<text x="200" y="121" font-size="14" font-weight="400" fill="#374151" text-anchor="start">(token as</text>
-<text x="200" y="140" font-size="14" font-weight="400" fill="#374151" text-anchor="start">password)</text>
-<path d="M334 102 H348" stroke="#2563EB" stroke-width="2.4" fill="none" marker-end="url(#a2563EB)"/>
-<rect x="352" y="52" width="148" height="100" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
-<text x="366" y="78" font-size="16" font-weight="700" fill="#1D4ED8">3</text>
-<text x="366" y="102" font-size="14" font-weight="400" fill="#374151" text-anchor="start">source start</text>
-<path d="M500 102 H514" stroke="#2563EB" stroke-width="2.4" fill="none" marker-end="url(#a2563EB)"/>
-<rect x="518" y="52" width="148" height="100" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
-<text x="532" y="78" font-size="16" font-weight="700" fill="#1D4ED8">4</text>
-<text x="532" y="102" font-size="14" font-weight="400" fill="#374151" text-anchor="start">Choose:</text>
-<text x="532" y="121" font-size="14" font-weight="400" fill="#374151" text-anchor="start">production</text>
-<text x="20" y="208" font-size="16" font-weight="700" fill="#15803D" text-anchor="start">4.2 Migration / regular restore</text>
-<rect x="20" y="222" width="148" height="100" rx="12" fill="#F0FDF4" stroke="#16A34A" stroke-width="2"/>
-<text x="34" y="248" font-size="16" font-weight="700" fill="#15803D">1</text>
-<text x="34" y="272" font-size="14" font-weight="400" fill="#374151" text-anchor="start">git clone child</text>
-<text x="34" y="291" font-size="14" font-weight="400" fill="#374151" text-anchor="start">repo</text>
-<path d="M168 272 H182" stroke="#16A34A" stroke-width="2.4" fill="none" marker-end="url(#a16A34A)"/>
-<rect x="186" y="222" width="148" height="100" rx="12" fill="#F0FDF4" stroke="#16A34A" stroke-width="2"/>
-<text x="200" y="248" font-size="16" font-weight="700" fill="#15803D">2</text>
-<text x="200" y="272" font-size="14" font-weight="400" fill="#374151" text-anchor="start">source start</text>
-<path d="M334 272 H348" stroke="#16A34A" stroke-width="2.4" fill="none" marker-end="url(#a16A34A)"/>
-<rect x="352" y="222" width="148" height="100" rx="12" fill="#F0FDF4" stroke="#16A34A" stroke-width="2"/>
-<text x="366" y="248" font-size="16" font-weight="700" fill="#15803D">3</text>
-<text x="366" y="272" font-size="14" font-weight="400" fill="#374151" text-anchor="start">source restore</text>
-<path d="M500 272 H514" stroke="#16A34A" stroke-width="2.4" fill="none" marker-end="url(#a16A34A)"/>
-<rect x="518" y="222" width="148" height="100" rx="12" fill="#F0FDF4" stroke="#16A34A" stroke-width="2"/>
-<text x="532" y="248" font-size="16" font-weight="700" fill="#15803D">4</text>
-<text x="532" y="272" font-size="14" font-weight="400" fill="#374151" text-anchor="start">Pick a backup</text>
-<text x="20" y="378" font-size="16" font-weight="700" fill="#9A3412" text-anchor="start">4.3 Hard copy restore</text>
-<rect x="20" y="392" width="148" height="100" rx="12" fill="#FFF7ED" stroke="#C2410C" stroke-width="2"/>
-<text x="34" y="418" font-size="16" font-weight="700" fill="#9A3412">1</text>
-<text x="34" y="442" font-size="14" font-weight="400" fill="#374151" text-anchor="start">New VPS server</text>
-<path d="M168 442 H182" stroke="#C2410C" stroke-width="2.4" fill="none" marker-end="url(#aC2410C)"/>
-<rect x="186" y="392" width="148" height="100" rx="12" fill="#FFF7ED" stroke="#C2410C" stroke-width="2"/>
-<text x="200" y="418" font-size="16" font-weight="700" fill="#9A3412">2</text>
-<text x="200" y="442" font-size="14" font-weight="400" fill="#374151" text-anchor="start">Upload zip from</text>
-<text x="200" y="461" font-size="14" font-weight="400" fill="#374151" text-anchor="start">USB</text>
-<path d="M334 442 H348" stroke="#C2410C" stroke-width="2.4" fill="none" marker-end="url(#aC2410C)"/>
-<rect x="352" y="392" width="148" height="100" rx="12" fill="#FFF7ED" stroke="#C2410C" stroke-width="2"/>
-<text x="366" y="418" font-size="16" font-weight="700" fill="#9A3412">3</text>
-<text x="366" y="442" font-size="14" font-weight="400" fill="#374151" text-anchor="start">Unpack zip</text>
-<path d="M500 442 H514" stroke="#C2410C" stroke-width="2.4" fill="none" marker-end="url(#aC2410C)"/>
-<rect x="518" y="392" width="148" height="100" rx="12" fill="#FFF7ED" stroke="#C2410C" stroke-width="2"/>
-<text x="532" y="418" font-size="16" font-weight="700" fill="#9A3412">4</text>
-<text x="532" y="442" font-size="14" font-weight="400" fill="#374151" text-anchor="start">Run the stack</text>
-<text x="20" y="548" font-size="16" font-weight="700" fill="#6D28D9" text-anchor="start">4.4 Development</text>
-<rect x="20" y="562" width="148" height="100" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
-<text x="34" y="588" font-size="16" font-weight="700" fill="#6D28D9">1</text>
-<text x="34" y="612" font-size="14" font-weight="400" fill="#374151" text-anchor="start">Fork base</text>
-<text x="34" y="631" font-size="14" font-weight="400" fill="#374151" text-anchor="start">repository</text>
-<path d="M168 612 H182" stroke="#7C3AED" stroke-width="2.4" fill="none" marker-end="url(#a7C3AED)"/>
-<rect x="186" y="562" width="148" height="100" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
-<text x="200" y="588" font-size="16" font-weight="700" fill="#6D28D9">2</text>
-<text x="200" y="612" font-size="14" font-weight="400" fill="#374151" text-anchor="start">Clone on</text>
-<text x="200" y="631" font-size="14" font-weight="400" fill="#374151" text-anchor="start">Windows/macOS</text>
-<path d="M334 612 H348" stroke="#7C3AED" stroke-width="2.4" fill="none" marker-end="url(#a7C3AED)"/>
-<rect x="352" y="562" width="148" height="100" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
-<text x="366" y="588" font-size="16" font-weight="700" fill="#6D28D9">3</text>
-<text x="366" y="612" font-size="14" font-weight="400" fill="#374151" text-anchor="start">Fix LF + exec</text>
-<text x="366" y="631" font-size="14" font-weight="400" fill="#374151" text-anchor="start">rights</text>
-<path d="M500 612 H514" stroke="#7C3AED" stroke-width="2.4" fill="none" marker-end="url(#a7C3AED)"/>
-<rect x="518" y="562" width="148" height="100" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
-<text x="532" y="588" font-size="16" font-weight="700" fill="#6D28D9">4</text>
-<text x="532" y="612" font-size="14" font-weight="400" fill="#374151" text-anchor="start">docker-compose</text>
-<text x="532" y="631" font-size="14" font-weight="400" fill="#374151" text-anchor="start">up</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 700" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Four deployment scenarios: initial deployment, migration, hard copy restore and development."><defs><marker id="aFFB020" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FFB020"/></marker><marker id="a5B8DEF" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5B8DEF"/></marker><marker id="a3DBE78" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3DBE78"/></marker><marker id="aA78BFA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#A78BFA"/></marker><marker id="aF87171" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#F87171"/></marker><marker id="aAEBBD0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#AEBBD0"/></marker></defs><rect width="680" height="700" fill="#0B1526"/><text x="20" y="38" font-size="16" font-weight="700" fill="#8DB4FF" text-anchor="start">4.1 Initial deployment</text>
+<rect x="20" y="52" width="148" height="100" rx="12" fill="#13254A" stroke="#5B8DEF" stroke-width="2"/>
+<text x="34" y="78" font-size="16" font-weight="700" fill="#8DB4FF">1</text>
+<text x="34" y="102" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">Fork base →</text>
+<text x="34" y="121" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">child repo</text>
+<path d="M168 102 H182" stroke="#5B8DEF" stroke-width="2.4" fill="none" marker-end="url(#a5B8DEF)"/>
+<rect x="186" y="52" width="148" height="100" rx="12" fill="#13254A" stroke="#5B8DEF" stroke-width="2"/>
+<text x="200" y="78" font-size="16" font-weight="700" fill="#8DB4FF">2</text>
+<text x="200" y="102" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">git clone</text>
+<text x="200" y="121" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">(token as</text>
+<text x="200" y="140" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">password)</text>
+<path d="M334 102 H348" stroke="#5B8DEF" stroke-width="2.4" fill="none" marker-end="url(#a5B8DEF)"/>
+<rect x="352" y="52" width="148" height="100" rx="12" fill="#13254A" stroke="#5B8DEF" stroke-width="2"/>
+<text x="366" y="78" font-size="16" font-weight="700" fill="#8DB4FF">3</text>
+<text x="366" y="102" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">source start</text>
+<path d="M500 102 H514" stroke="#5B8DEF" stroke-width="2.4" fill="none" marker-end="url(#a5B8DEF)"/>
+<rect x="518" y="52" width="148" height="100" rx="12" fill="#13254A" stroke="#5B8DEF" stroke-width="2"/>
+<text x="532" y="78" font-size="16" font-weight="700" fill="#8DB4FF">4</text>
+<text x="532" y="102" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">Choose:</text>
+<text x="532" y="121" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">production</text>
+<text x="20" y="208" font-size="16" font-weight="700" fill="#5BE08F" text-anchor="start">4.2 Migration / regular restore</text>
+<rect x="20" y="222" width="148" height="100" rx="12" fill="#11301F" stroke="#3DBE78" stroke-width="2"/>
+<text x="34" y="248" font-size="16" font-weight="700" fill="#5BE08F">1</text>
+<text x="34" y="272" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">git clone child</text>
+<text x="34" y="291" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">repo</text>
+<path d="M168 272 H182" stroke="#3DBE78" stroke-width="2.4" fill="none" marker-end="url(#a3DBE78)"/>
+<rect x="186" y="222" width="148" height="100" rx="12" fill="#11301F" stroke="#3DBE78" stroke-width="2"/>
+<text x="200" y="248" font-size="16" font-weight="700" fill="#5BE08F">2</text>
+<text x="200" y="272" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">source start</text>
+<path d="M334 272 H348" stroke="#3DBE78" stroke-width="2.4" fill="none" marker-end="url(#a3DBE78)"/>
+<rect x="352" y="222" width="148" height="100" rx="12" fill="#11301F" stroke="#3DBE78" stroke-width="2"/>
+<text x="366" y="248" font-size="16" font-weight="700" fill="#5BE08F">3</text>
+<text x="366" y="272" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">source restore</text>
+<path d="M500 272 H514" stroke="#3DBE78" stroke-width="2.4" fill="none" marker-end="url(#a3DBE78)"/>
+<rect x="518" y="222" width="148" height="100" rx="12" fill="#11301F" stroke="#3DBE78" stroke-width="2"/>
+<text x="532" y="248" font-size="16" font-weight="700" fill="#5BE08F">4</text>
+<text x="532" y="272" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">Pick a backup</text>
+<text x="20" y="378" font-size="16" font-weight="700" fill="#FFC651" text-anchor="start">4.3 Hard copy restore</text>
+<rect x="20" y="392" width="148" height="100" rx="12" fill="#33260E" stroke="#FFB020" stroke-width="2"/>
+<text x="34" y="418" font-size="16" font-weight="700" fill="#FFC651">1</text>
+<text x="34" y="442" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">New VPS server</text>
+<path d="M168 442 H182" stroke="#FFB020" stroke-width="2.4" fill="none" marker-end="url(#aFFB020)"/>
+<rect x="186" y="392" width="148" height="100" rx="12" fill="#33260E" stroke="#FFB020" stroke-width="2"/>
+<text x="200" y="418" font-size="16" font-weight="700" fill="#FFC651">2</text>
+<text x="200" y="442" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">Upload zip from</text>
+<text x="200" y="461" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">USB</text>
+<path d="M334 442 H348" stroke="#FFB020" stroke-width="2.4" fill="none" marker-end="url(#aFFB020)"/>
+<rect x="352" y="392" width="148" height="100" rx="12" fill="#33260E" stroke="#FFB020" stroke-width="2"/>
+<text x="366" y="418" font-size="16" font-weight="700" fill="#FFC651">3</text>
+<text x="366" y="442" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">Unpack zip</text>
+<path d="M500 442 H514" stroke="#FFB020" stroke-width="2.4" fill="none" marker-end="url(#aFFB020)"/>
+<rect x="518" y="392" width="148" height="100" rx="12" fill="#33260E" stroke="#FFB020" stroke-width="2"/>
+<text x="532" y="418" font-size="16" font-weight="700" fill="#FFC651">4</text>
+<text x="532" y="442" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">Run the stack</text>
+<text x="20" y="548" font-size="16" font-weight="700" fill="#C4B5FD" text-anchor="start">4.4 Development</text>
+<rect x="20" y="562" width="148" height="100" rx="12" fill="#241B44" stroke="#A78BFA" stroke-width="2"/>
+<text x="34" y="588" font-size="16" font-weight="700" fill="#C4B5FD">1</text>
+<text x="34" y="612" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">Fork base</text>
+<text x="34" y="631" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">repository</text>
+<path d="M168 612 H182" stroke="#A78BFA" stroke-width="2.4" fill="none" marker-end="url(#aA78BFA)"/>
+<rect x="186" y="562" width="148" height="100" rx="12" fill="#241B44" stroke="#A78BFA" stroke-width="2"/>
+<text x="200" y="588" font-size="16" font-weight="700" fill="#C4B5FD">2</text>
+<text x="200" y="612" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">Clone on</text>
+<text x="200" y="631" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">Windows/macOS</text>
+<path d="M334 612 H348" stroke="#A78BFA" stroke-width="2.4" fill="none" marker-end="url(#aA78BFA)"/>
+<rect x="352" y="562" width="148" height="100" rx="12" fill="#241B44" stroke="#A78BFA" stroke-width="2"/>
+<text x="366" y="588" font-size="16" font-weight="700" fill="#C4B5FD">3</text>
+<text x="366" y="612" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">Fix LF + exec</text>
+<text x="366" y="631" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">rights</text>
+<path d="M500 612 H514" stroke="#A78BFA" stroke-width="2.4" fill="none" marker-end="url(#aA78BFA)"/>
+<rect x="518" y="562" width="148" height="100" rx="12" fill="#241B44" stroke="#A78BFA" stroke-width="2"/>
+<text x="532" y="588" font-size="16" font-weight="700" fill="#C4B5FD">4</text>
+<text x="532" y="612" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">docker-compose</text>
+<text x="532" y="631" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">up</text></svg>

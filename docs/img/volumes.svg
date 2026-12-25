@@ -1,38 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 640" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Docker volumes on the host and which containers mount them."><defs><marker id="aC2410C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#C2410C"/></marker><marker id="a2563EB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2563EB"/></marker><marker id="a16A34A" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#16A34A"/></marker><marker id="a7C3AED" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7C3AED"/></marker><marker id="aDC2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#DC2626"/></marker><marker id="a4B5563" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4B5563"/></marker></defs><rect width="680" height="640" fill="#fff"/><rect x="20" y="20" width="200" height="230" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
-<text x="34" y="46" font-size="16" font-weight="700" fill="#1D4ED8">wp-apache</text>
-<text x="34" y="68" font-size="14" fill="#374151">./ → ${DOC}</text>
-<text x="34" y="88" font-size="14" fill="#374151">letsencrypt</text>
-<text x="34" y="108" font-size="14" fill="#374151"></text>
-<text x="34" y="128" font-size="14" fill="#374151">Document root</text>
-<text x="34" y="148" font-size="14" fill="#374151">/var/www/html</text>
-<rect x="240" y="20" width="200" height="230" rx="12" fill="#F0FDF4" stroke="#16A34A" stroke-width="2"/>
-<text x="254" y="46" font-size="16" font-weight="700" fill="#15803D">wp-mysql</text>
-<text x="254" y="68" font-size="14" fill="#374151">mysql_server_data</text>
-<text x="254" y="88" font-size="14" fill="#374151">mysql_client_binaries</text>
-<text x="254" y="108" font-size="14" fill="#374151"></text>
-<text x="254" y="128" font-size="14" fill="#374151">Copies its MySQL</text>
-<text x="254" y="148" font-size="14" fill="#374151">binaries to the volume</text>
-<rect x="460" y="20" width="200" height="230" rx="12" fill="#FFF7ED" stroke="#C2410C" stroke-width="2"/>
-<text x="474" y="46" font-size="16" font-weight="700" fill="#9A3412">wp-wrapper</text>
-<text x="474" y="68" font-size="14" fill="#374151">./ → ${DOC}/</text>
-<text x="474" y="88" font-size="14" fill="#374151">opendkim</text>
-<text x="474" y="108" font-size="14" fill="#374151">opendkim.conf</text>
-<text x="474" y="128" font-size="14" fill="#374151">mysql_server_data</text>
-<text x="474" y="148" font-size="14" fill="#374151">mysql_client_binaries</text>
-<rect x="20" y="300" width="640" height="320" rx="16" fill="#F7F8FA" stroke="#D1D5DB" stroke-width="2" stroke-dasharray="6 5"/>
-<text x="36" y="328" font-size="17" font-weight="700" fill="#111827">Host · named volumes</text>
-<rect x="40" y="350" width="600" height="56" rx="12" fill="#F0FDF4" stroke="#16A34A" stroke-width="2"/>
-<text x="56" y="384" transform="translate(0 0)" font-size="15" font-weight="700" font-family="JetBrains Mono, Consolas, monospace" fill="#15803D">mysql_server_data</text>
-<text x="300" y="384" font-size="14" font-weight="400" fill="#374151" text-anchor="start">MySQL data files</text>
-<rect x="40" y="416" width="600" height="56" rx="12" fill="#F0FDF4" stroke="#16A34A" stroke-width="2"/>
-<text x="56" y="384" transform="translate(0 66)" font-size="15" font-weight="700" font-family="JetBrains Mono, Consolas, monospace" fill="#15803D">mysql_client_binaries</text>
-<text x="300" y="450" font-size="14" font-weight="400" fill="#374151" text-anchor="start">mysql tools used by wp-wrapper for dumps</text>
-<rect x="40" y="482" width="600" height="56" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
-<text x="56" y="384" transform="translate(0 132)" font-size="15" font-weight="700" font-family="JetBrains Mono, Consolas, monospace" fill="#1D4ED8">letsencrypt</text>
-<text x="300" y="516" font-size="14" font-weight="400" fill="#374151" text-anchor="start">SSL certificates</text>
-<rect x="40" y="548" width="600" height="56" rx="12" fill="#FFF7ED" stroke="#C2410C" stroke-width="2"/>
-<text x="56" y="384" transform="translate(0 198)" font-size="15" font-weight="700" font-family="JetBrains Mono, Consolas, monospace" fill="#9A3412">opendkim</text>
-<text x="300" y="582" font-size="14" font-weight="400" fill="#374151" text-anchor="start">DKIM keys</text>
-<path d="M120 250 V300" stroke="#2563EB" stroke-width="2.4" fill="none" marker-end="url(#a2563EB)"/>
-<path d="M340 250 V300" stroke="#16A34A" stroke-width="2.4" fill="none" marker-end="url(#a16A34A)"/>
-<path d="M560 250 V300" stroke="#C2410C" stroke-width="2.4" fill="none" marker-end="url(#aC2410C)"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 640" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Docker volumes on the host and which containers mount them."><defs><marker id="aFFB020" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FFB020"/></marker><marker id="a5B8DEF" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5B8DEF"/></marker><marker id="a3DBE78" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3DBE78"/></marker><marker id="aA78BFA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#A78BFA"/></marker><marker id="aF87171" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#F87171"/></marker><marker id="aAEBBD0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#AEBBD0"/></marker></defs><rect width="680" height="640" fill="#0B1526"/><rect x="20" y="20" width="200" height="230" rx="12" fill="#13254A" stroke="#5B8DEF" stroke-width="2"/>
+<text x="34" y="46" font-size="16" font-weight="700" fill="#8DB4FF">wp-apache</text>
+<text x="34" y="68" font-size="14" fill="#D5DEEC">./ → ${DOC}</text>
+<text x="34" y="88" font-size="14" fill="#D5DEEC">letsencrypt</text>
+<text x="34" y="108" font-size="14" fill="#D5DEEC"></text>
+<text x="34" y="128" font-size="14" fill="#D5DEEC">Document root</text>
+<text x="34" y="148" font-size="14" fill="#D5DEEC">/var/www/html</text>
+<rect x="240" y="20" width="200" height="230" rx="12" fill="#11301F" stroke="#3DBE78" stroke-width="2"/>
+<text x="254" y="46" font-size="16" font-weight="700" fill="#5BE08F">wp-mysql</text>
+<text x="254" y="68" font-size="14" fill="#D5DEEC">mysql_server_data</text>
+<text x="254" y="88" font-size="14" fill="#D5DEEC">mysql_client_binaries</text>
+<text x="254" y="108" font-size="14" fill="#D5DEEC"></text>
+<text x="254" y="128" font-size="14" fill="#D5DEEC">Copies its MySQL</text>
+<text x="254" y="148" font-size="14" fill="#D5DEEC">binaries to the volume</text>
+<rect x="460" y="20" width="200" height="230" rx="12" fill="#33260E" stroke="#FFB020" stroke-width="2"/>
+<text x="474" y="46" font-size="16" font-weight="700" fill="#FFC651">wp-wrapper</text>
+<text x="474" y="68" font-size="14" fill="#D5DEEC">./ → ${DOC}/</text>
+<text x="474" y="88" font-size="14" fill="#D5DEEC">opendkim</text>
+<text x="474" y="108" font-size="14" fill="#D5DEEC">opendkim.conf</text>
+<text x="474" y="128" font-size="14" fill="#D5DEEC">mysql_server_data</text>
+<text x="474" y="148" font-size="14" fill="#D5DEEC">mysql_client_binaries</text>
+<rect x="20" y="300" width="640" height="320" rx="16" fill="#101D33" stroke="#2A3D60" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="36" y="328" font-size="17" font-weight="700" fill="#FFFFFF">Host · named volumes</text>
+<rect x="40" y="350" width="600" height="56" rx="12" fill="#11301F" stroke="#3DBE78" stroke-width="2"/>
+<text x="56" y="384" transform="translate(0 0)" font-size="15" font-weight="700" font-family="JetBrains Mono, Consolas, monospace" fill="#5BE08F">mysql_server_data</text>
+<text x="300" y="384" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">MySQL data files</text>
+<rect x="40" y="416" width="600" height="56" rx="12" fill="#11301F" stroke="#3DBE78" stroke-width="2"/>
+<text x="56" y="384" transform="translate(0 66)" font-size="15" font-weight="700" font-family="JetBrains Mono, Consolas, monospace" fill="#5BE08F">mysql_client_binaries</text>
+<text x="300" y="450" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">mysql tools used by wp-wrapper for dumps</text>
+<rect x="40" y="482" width="600" height="56" rx="12" fill="#13254A" stroke="#5B8DEF" stroke-width="2"/>
+<text x="56" y="384" transform="translate(0 132)" font-size="15" font-weight="700" font-family="JetBrains Mono, Consolas, monospace" fill="#8DB4FF">letsencrypt</text>
+<text x="300" y="516" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">SSL certificates</text>
+<rect x="40" y="548" width="600" height="56" rx="12" fill="#33260E" stroke="#FFB020" stroke-width="2"/>
+<text x="56" y="384" transform="translate(0 198)" font-size="15" font-weight="700" font-family="JetBrains Mono, Consolas, monospace" fill="#FFC651">opendkim</text>
+<text x="300" y="582" font-size="14" font-weight="400" fill="#D5DEEC" text-anchor="start">DKIM keys</text>
+<path d="M120 250 V300" stroke="#5B8DEF" stroke-width="2.4" fill="none" marker-end="url(#a5B8DEF)"/>
+<path d="M340 250 V300" stroke="#3DBE78" stroke-width="2.4" fill="none" marker-end="url(#a3DBE78)"/>
+<path d="M560 250 V300" stroke="#FFB020" stroke-width="2.4" fill="none" marker-end="url(#aFFB020)"/></svg>
