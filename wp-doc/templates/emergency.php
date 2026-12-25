@@ -46,8 +46,8 @@ $items = array(
 		</div>
 		<div class="card card--big stack">
 			<h2 class="h3 h3--lg">Then keep it safe</h2>
-			<p class="muted">After recovery, WP Doc Care runs daily backups for $70 a month. If it ever happens again, we put it back the same day.</p>
-			<a class="link" href="<?php echo wpdoc_url( 'wp-doc-care' ); ?>">See WP Doc Care →</a>
+			<p class="muted">After recovery, SiteFix Care runs daily backups for $70 a month. If it ever happens again, we put it back the same day.</p>
+			<a class="link" href="<?php echo wpdoc_url( 'sitefix-care' ); ?>">See SiteFix Care →</a>
 		</div>
 	</div>
 </section>

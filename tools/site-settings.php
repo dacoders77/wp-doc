@@ -25,6 +25,24 @@ if ( ! empty( $cfg['title'] ) && get_option( 'blogname' ) !== $cfg['title'] ) {
 	update_option( 'blogname', $cfg['title'] );
 	$changed[] = 'blogname=' . $cfg['title'];
 }
+if ( ! empty( $cfg['tagline'] ) && get_option( 'blogdescription' ) !== $cfg['tagline'] ) {
+	update_option( 'blogdescription', $cfg['tagline'] );
+	$changed[] = 'tagline';
+}
+if ( ! empty( $cfg['rename_pages'] ) && is_array( $cfg['rename_pages'] ) ) {
+	foreach ( $cfg['rename_pages'] as $old_slug => $to ) {
+		$page = get_page_by_path( $old_slug );
+		if ( ! $page || empty( $to['slug'] ) || get_page_by_path( $to['slug'] ) ) {
+			continue;
+		}
+		wp_update_post( array(
+			'ID'         => $page->ID,
+			'post_name'  => sanitize_title( $to['slug'] ),
+			'post_title' => ! empty( $to['title'] ) ? $to['title'] : $page->post_title,
+		) );
+		$changed[] = "page $old_slug -> {$to['slug']}";
+	}
+}
 if ( $changed ) {
 	flush_rewrite_rules( false );
 }

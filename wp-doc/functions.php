@@ -1,6 +1,6 @@
 <?php
 /**
- * WP Doc theme.
+ * SiteFix305 theme.
  */
 defined( 'ABSPATH' ) || exit;
 
@@ -10,7 +10,7 @@ if ( isset( $_SERVER['HTTP_X_FORWARDED_PROTO'] ) && 'https' === strtolower( $_SE
 	$_SERVER['HTTPS'] = 'on';
 }
 
-define( 'WPDOC_VERSION', '1.0.2' );
+define( 'WPDOC_VERSION', '1.1.0' );
 define( 'WPDOC_PHONE', '(305) 789-6565' );
 define( 'WPDOC_TEL', 'tel:3057896565' );
 
@@ -56,7 +56,7 @@ function wpdoc_required_pages() {
 		'home'               => 'Home',
 		'blog'               => 'Blog',
 		'emergency-recovery' => 'Emergency recovery',
-		'wp-doc-care'        => 'WP Doc Care',
+		'sitefix-care'       => 'SiteFix Care',
 		'who-we-help'        => 'Who we help',
 		'get-help'           => 'Get help',
 	);
@@ -100,6 +100,7 @@ add_filter( 'template_include', function ( $template ) {
 	$slug = get_post_field( 'post_name', get_queried_object_id() );
 	$map  = array(
 		'emergency-recovery' => 'templates/emergency.php',
+		'sitefix-care'       => 'templates/care.php',
 		'wp-doc-care'        => 'templates/care.php',
 		'who-we-help'        => 'templates/who-we-help.php',
 		'get-help'           => 'templates/get-help.php',

@@ -1,4 +1,4 @@
-# WP Doc website
+# SiteFix305 website
 
 This repository is a WordPress site whose front end is built and maintained by **Claude Code**.
 
@@ -18,7 +18,7 @@ This repository is a WordPress site whose front end is built and maintained by *
 - `.github/workflows/deploy.yml` — auto-deploy to the server
 
 ## What the theme does on activation
-Creates the pages it needs (Home, Blog, Emergency recovery, WP Doc Care, Who we help, Get help, and the six problem pages), sets Home as the front page and Blog as the posts page. Existing pages with the same slug are kept.
+Creates the pages it needs (Home, Blog, Emergency recovery, SiteFix Care, Who we help, Get help, and the six problem pages), sets Home as the front page and Blog as the posts page. Existing pages with the same slug are kept.
 
 ## Leads
 The "Get help" form saves every request under **Leads** in wp-admin and also tries to email the admin address.

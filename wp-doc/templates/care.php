@@ -15,7 +15,7 @@ $items = array(
 ?>
 <section class="wrap page-hero stack">
 	<span class="eyebrow">Never lose your site again</span>
-	<h1 class="h1">WP Doc Care</h1>
+	<h1 class="h1">SiteFix Care</h1>
 	<p class="lead">We run your backups and your recovery, so you never have to think about them. If your site is hacked, broken or deleted, we put the clean version back.</p>
 	<div class="bigprice"><strong>$70</strong><span class="muted">per website, per month</span></div>
 	<div class="btn-row">
@@ -43,7 +43,7 @@ $items = array(
 	<div class="wrap wrap--narrow stack">
 		<span class="eyebrow">Why it matters · a real case</span>
 		<p class="quote">An association in Miramar, Florida came to us after its website was taken over. Malicious code on the home page attacked visitors' devices. Nobody could log in, and the original developer was gone.</p>
-		<p class="lead">The only backup, kept by the hosting company, was infected too: the malware had been in the site for months, so every saved copy had it. With WP Doc Care, we would have gone back to a clean version from before the attack and had the site online the same day.</p>
+		<p class="lead">The only backup, kept by the hosting company, was infected too: the malware had been in the site for months, so every saved copy had it. With SiteFix Care, we would have gone back to a clean version from before the attack and had the site online the same day.</p>
 	</div>
 </section>
 

@@ -12,9 +12,9 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
 	<div class="wrap site-header__inner">
-		<a class="logo" href="<?php echo wpdoc_url(); ?>" aria-label="WP Doc home">
+		<a class="logo" href="<?php echo wpdoc_url(); ?>" aria-label="SiteFix305 home">
 			<span class="logo__mark"><?php wpdoc_icon( 'M12 5v14M5 12h14', 22, '#0B1526', 2.6 ); ?></span>
-			<span class="logo__text">WP Doc</span>
+			<span class="logo__text">SiteFix<span class="logo__num">305</span></span>
 		</a>
 		<div class="site-header__right">
 			<a class="site-header__phone" href="<?php echo esc_url( WPDOC_TEL ); ?>"><?php echo esc_html( WPDOC_PHONE ); ?></a>
@@ -26,7 +26,7 @@
 		<nav id="site-menu" class="menu" aria-label="Main menu" hidden>
 			<a href="<?php echo wpdoc_url(); ?>">Home</a>
 			<a href="<?php echo wpdoc_url( 'emergency-recovery' ); ?>">Emergency recovery</a>
-			<a href="<?php echo wpdoc_url( 'wp-doc-care' ); ?>">WP Doc Care</a>
+			<a href="<?php echo wpdoc_url( 'sitefix-care' ); ?>">SiteFix Care</a>
 			<a href="<?php echo wpdoc_url( 'who-we-help' ); ?>">Who we help</a>
 			<a href="<?php echo wpdoc_url( 'blog' ); ?>">Blog</a>
 			<span class="menu__label">Common problems</span>

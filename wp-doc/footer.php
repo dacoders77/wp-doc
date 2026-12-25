@@ -4,13 +4,13 @@
 	<div class="wrap site-footer__inner">
 		<div class="site-footer__cols">
 			<div class="stack-sm">
-				<span class="logo__text">WP Doc</span>
+				<span class="logo__text">SiteFix<span class="logo__num">305</span></span>
 				<span class="muted">WordPress recovery and daily backups, done for you.</span>
 			</div>
 			<div class="stack-sm">
 				<span class="eyebrow eyebrow--muted">Services</span>
 				<a href="<?php echo wpdoc_url( 'emergency-recovery' ); ?>">Emergency recovery</a>
-				<a href="<?php echo wpdoc_url( 'wp-doc-care' ); ?>">WP Doc Care</a>
+				<a href="<?php echo wpdoc_url( 'sitefix-care' ); ?>">SiteFix Care</a>
 			</div>
 			<div class="stack-sm">
 				<span class="eyebrow eyebrow--muted">Company</span>
@@ -24,7 +24,7 @@
 				<span>Serving the US and Canada</span>
 			</div>
 		</div>
-		<div class="site-footer__legal">&copy; <?php echo esc_html( gmdate( 'Y' ) ); ?> WP Doc · Florida, USA</div>
+		<div class="site-footer__legal">&copy; <?php echo esc_html( gmdate( 'Y' ) ); ?> SiteFix305 · Florida, USA</div>
 	</div>
 </footer>
 <?php wp_footer(); ?>

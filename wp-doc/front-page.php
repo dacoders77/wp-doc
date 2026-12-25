@@ -9,7 +9,7 @@ $steps = array(
 	array( 'Daily backups start', 'If anything breaks again, we restore it. You forget about it.' ),
 );
 $faqs = array(
-	array( 'Do I need to know anything technical?', 'No. If you can make a phone call, you can use WP Doc.' ),
+	array( 'Do I need to know anything technical?', 'No. If you can make a phone call, you can use SiteFix305.' ),
 	array( 'My site is hacked and I have no backup. Can you help?', "Yes. That's what emergency recovery is for. We rebuild from whatever survived." ),
 	array( 'Will this stop hackers?', 'No service can promise that. What we promise is a fast way back when it happens.' ),
 	array( 'What exactly do you back up?', 'The whole site: content, images, plugins, themes and the database.' ),
@@ -30,7 +30,7 @@ $faqs = array(
 		<div class="browser-bar"><span></span><span></span><span></span><span class="browser-bar__url">yourbusiness.com</span></div>
 		<div class="timeline">
 			<div class="tl tl--bad"><?php wpdoc_icon( 'M12 3l10 18H2L12 3zM12 10v5M12 18v.01', 22, '#FF8A8A', 2 ); ?><span><strong>9:14 AM</strong> · Site hacked, redirects to spam</span></div>
-			<div class="tl"><?php wpdoc_icon( 'M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z', 22, '#FFB020', 2 ); ?><span><strong>9:30 AM</strong> · WP Doc is on it</span></div>
+			<div class="tl"><?php wpdoc_icon( 'M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z', 22, '#FFB020', 2 ); ?><span><strong>9:30 AM</strong> · SiteFix305 is on it</span></div>
 			<div class="tl tl--good"><?php wpdoc_icon( 'M5 12l5 5L20 7', 22, '#5BE08F', 2.2 ); ?><span><strong>Same day</strong> · Clean site back online</span></div>
 		</div>
 	</div>
@@ -81,10 +81,10 @@ $faqs = array(
 			</div>
 			<div class="price">
 				<span class="eyebrow eyebrow--muted">Never lose your site again</span>
-				<h3 class="h3 h3--lg">WP Doc Care</h3>
+				<h3 class="h3 h3--lg">SiteFix Care</h3>
 				<p class="muted"><strong class="price__num">$70</strong> per website, per month</p>
 				<p class="muted">Daily backups, six months of history and every restore done by us.</p>
-				<a class="btn btn--outline" href="<?php echo wpdoc_url( 'wp-doc-care' ); ?>">See what's included</a>
+				<a class="btn btn--outline" href="<?php echo wpdoc_url( 'sitefix-care' ); ?>">See what's included</a>
 			</div>
 		</div>
 	</div>

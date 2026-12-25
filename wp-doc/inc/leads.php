@@ -82,7 +82,7 @@ function wpdoc_handle_lead() {
 		$body .= $label . ': ' . $data[ $k ] . "\n";
 	}
 	$body .= "\n" . admin_url( 'edit.php?post_type=wpdoc_lead' );
-	wp_mail( get_option( 'admin_email' ), 'New WP Doc lead: ' . $data['problem'], $body );
+	wp_mail( get_option( 'admin_email' ), 'New SiteFix305 lead: ' . $data['problem'], $body );
 
 	wp_safe_redirect( add_query_arg( 'sent', '1', $back ) . '#help-form' );
 	exit;

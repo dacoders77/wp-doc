@@ -1,3 +1,8 @@
 {
-  "url": "https://sitefix305.com"
+  "url": "https://sitefix305.com",
+  "title": "SiteFix305",
+  "tagline": "WordPress emergency recovery and daily backups",
+  "rename_pages": {
+    "wp-doc-care": { "slug": "sitefix-care", "title": "SiteFix Care" }
+  }
 }
