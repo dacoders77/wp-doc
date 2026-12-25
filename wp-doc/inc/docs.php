@@ -62,7 +62,7 @@ function wpdoc_current_doc() {
 	$doc = array(
 		'slug' => $slug,
 		'meta' => $meta,
-		'html' => file_get_contents( $file ),
+		'html' => str_replace( '{{DOCS_ASSETS}}', esc_url( get_template_directory_uri() . '/docs-build' ), file_get_contents( $file ) ),
 		'toc'  => file_exists( $dir . '/' . $slug . '.toc.json' ) ? json_decode( file_get_contents( $dir . '/' . $slug . '.toc.json' ), true ) : array(),
 		'nav'  => $nav,
 		'prev' => ( false !== $i && $i > 0 ) ? $find( $nav['order'][ $i - 1 ] ) : null,

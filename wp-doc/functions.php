@@ -10,7 +10,7 @@ if ( isset( $_SERVER['HTTP_X_FORWARDED_PROTO'] ) && 'https' === strtolower( $_SE
 	$_SERVER['HTTPS'] = 'on';
 }
 
-define( 'WPDOC_VERSION', '1.2.0' );
+define( 'WPDOC_VERSION', '1.3.0' );
 define( 'WPDOC_PHONE', '(305) 789-6565' );
 define( 'WPDOC_TEL', 'tel:3057896565' );
 

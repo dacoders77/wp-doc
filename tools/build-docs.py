@@ -17,6 +17,7 @@ Writes <out_dir>/<slug>.html (page body), <out_dir>/<slug>.toc.json and <out_dir
 import json
 import pathlib
 import re
+import shutil
 import sys
 
 import markdown
@@ -55,6 +56,8 @@ def main():
         )
         html = md.convert(body)
         # Wrap tables so wide ones scroll on phones.
+        # Images live in docs/img/; the theme swaps the placeholder for the real URL.
+        html = html.replace('src="img/', 'src="{{DOCS_ASSETS}}/img/')
         html = html.replace("<table>", '<div class="table-wrap"><table>').replace("</table>", "</table></div>")
         (out / f"{slug}.html").write_text(html, encoding="utf-8")
         toc = [
@@ -70,6 +73,9 @@ def main():
             "summary": meta.get("summary", ""),
         })
         print(f"built docs/{md_file.name} -> /docs/{'' if slug == 'index' else slug + '/'}")
+
+    if (src / "img").is_dir():
+        shutil.copytree(src / "img", out / "img", dirs_exist_ok=True)
 
     pages.sort(key=lambda p: (p["order"], p["title"]))
     sections = []

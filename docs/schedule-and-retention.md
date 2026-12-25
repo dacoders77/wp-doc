@@ -1,8 +1,8 @@
 ---
 title: Schedule and retention
-section: How backups work
-order: 11
-summary: How often snapshots run and how long they are kept.
+section: Backups
+order: 21
+summary: How often snapshots run and why they are kept for months.
 ---
 
 ## Schedule
@@ -10,15 +10,14 @@ summary: How often snapshots run and how long they are kept.
 | Setting | Value |
 |---|---|
 | Default frequency | Daily |
-| Optional frequency | Hourly, on request |
-| Maximum data loss with daily backups | Up to one day of changes |
+| Optional frequency | Hourly |
+| Data at risk with daily backups | At most one day of changes |
+| Scheduler | Linux cron |
 
 ## Retention
 
-Snapshots are kept for **up to six months**.
+Backups are kept in a historical sequence going back **up to six months or longer**.
 
-Long retention matters because malware often stays hidden for weeks or months. A backup that only goes back a few days can be infected too. Six months of history lets us restore a version from before the infection started, not just yesterday's copy.
+![Retention timeline](img/retention.svg)
 
-## Quarterly manual review
-
-Every three months a person checks each site: pending updates, backup health, and a test that restores actually work. Automation alone does not replace a human check.
+Long retention is the key safeguard. Malware often hides for weeks or months before anyone notices. In the [Miramar case](/docs/case-study-miramar-hoa/), the hosting company's backup contained 45 instances of malware, planted months earlier. A backup that only goes back a few days would have been useless. With six months of history we can restore a version from before the infection started.

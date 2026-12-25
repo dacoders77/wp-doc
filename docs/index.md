@@ -1,36 +1,32 @@
 ---
-title: SiteFix305 documentation
-section: Getting started
+title: Introduction
+section: Prologue
 order: 1
-summary: How the SiteFix305 backup and recovery service works, written for IT teams evaluating it.
+summary: How SiteFix305 keeps WordPress sites recoverable. Written for IT teams, developers and auditors.
 ---
 
 ## What SiteFix305 is
 
-SiteFix305 is a fully managed backup and disaster-recovery service for WordPress sites. It does not try to prevent every attack. It makes recovery fast and predictable: when a site is hacked, broken or deleted, the last clean version is restored the same day.
+SiteFix305 is a managed backup, monitoring and disaster-recovery service for WordPress. It is built on one assumption: **any website can be breached.** Firewalls and updates lower the risk but do not remove it, so the service is designed around a fast, verified way back to a clean copy.
 
-The service is fully managed. The site owner installs nothing and configures nothing; our team sets up the backup system, runs it, and performs every restore.
+The service is fully managed. Clients install nothing. Our team deploys the stack, runs the backups, watches for unauthorized changes and performs every restore.
 
-## How it works, in one picture
+![SiteFix305 architecture](img/architecture.svg)
 
-```text
-  ┌──────────────────────┐   daily (hourly optional)   ┌───────────────────────────┐
-  │  Client WordPress    │ ──────────────────────────▶ │  Private backup repository │
-  │  files + database    │                             │  (kept apart from the site)│
-  └──────────┬───────────┘                             └─────────────┬─────────────┘
-             │  daily comparison with the clean copy                 │
-             ▼                                                       │ restore point
-  ┌──────────────────────┐   unauthorized change found               │ (up to 6 months back)
-  │  Change monitoring   │ ──────────────▶ alert ─▶ review ─▶ roll back ◀┘
-  └──────────────────────┘
-```
+## What the service covers
 
-## Where to go next
-
-| If you want to know… | Read |
+| Area | What we provide |
 |---|---|
-| Which components run where | [Architecture](/docs/architecture/) |
-| Exactly what is captured | [What gets backed up](/docs/what-gets-backed-up/) |
-| How often, and how far back | [Schedule and retention](/docs/schedule-and-retention/) |
-| What happens during a restore | [Restore process](/docs/restore-process/) |
-| How we access your server | [Access and security](/docs/access-and-security/) |
+| Hosting setup | WordPress deployed in a Docker container on a Linux server over SSH, not on shared hosting |
+| Backups | Automated snapshots, daily by default and hourly on request, stored outside the website container |
+| Code archive | Every source-code change pushed to a private GitHub repository |
+| Monitoring | Daily comparison of production code with the archive; email alerts on unauthorized changes |
+| Retention | Restore points going back up to six months or longer |
+| Recovery | Same-day restore by our team |
+| Continuity | Hard copy of source code, content and documents on USB, plus manuals for every role |
+
+## How to read these docs
+
+- New here? Start with [How it works](/docs/how-it-works/) and [Architecture](/docs/architecture/).
+- Evaluating risk? Read [Docker isolation](/docs/docker-isolation/), [Change monitoring](/docs/change-monitoring/) and [Access levels](/docs/access-levels/).
+- Want proof? See the [Miramar HOA case study](/docs/case-study-miramar-hoa/).

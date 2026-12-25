@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Monitoring loop: compare, alert, review, roll back.">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#C2410C"/></marker></defs>
+  <rect width="640" height="210" fill="#fff"/>
+  <g font-size="15">
+    <rect x="12" y="40" width="136" height="130" rx="14" fill="#F7F8FA" stroke="#D1D5DB" stroke-width="2"/>
+    <text x="30" y="76" font-size="28" font-weight="800" fill="#C2410C">1</text>
+    <text x="30" y="110" font-weight="700" fill="#111827">Compare</text>
+    <text x="30" y="134" fill="#6B7280">live vs.</text><text x="30" y="154" fill="#6B7280">GitHub copy</text>
+    <rect x="170" y="40" width="136" height="130" rx="14" fill="#FFF4E5" stroke="#FDBA74" stroke-width="2"/>
+    <text x="188" y="76" font-size="28" font-weight="800" fill="#C2410C">2</text>
+    <text x="188" y="110" font-weight="700" fill="#111827">Alert</text>
+    <text x="188" y="134" fill="#6B7280">email admin +</text><text x="188" y="154" fill="#6B7280">security officer</text>
+    <rect x="328" y="40" width="136" height="130" rx="14" fill="#F7F8FA" stroke="#D1D5DB" stroke-width="2"/>
+    <text x="346" y="76" font-size="28" font-weight="800" fill="#C2410C">3</text>
+    <text x="346" y="110" font-weight="700" fill="#111827">Review</text>
+    <text x="346" y="134" fill="#6B7280">authorized</text><text x="346" y="154" fill="#6B7280">or not?</text>
+    <rect x="486" y="40" width="142" height="130" rx="14" fill="#F0FDF4" stroke="#4ADE80" stroke-width="2"/>
+    <text x="504" y="76" font-size="28" font-weight="800" fill="#15803D">4</text>
+    <text x="504" y="110" font-weight="700" fill="#111827">Roll back</text>
+    <text x="504" y="134" fill="#6B7280">restore code,</text><text x="504" y="154" fill="#6B7280">harden</text>
+  </g>
+  <path d="M150 105 H166" stroke="#C2410C" stroke-width="2.5" marker-end="url(#a)"/>
+  <path d="M308 105 H324" stroke="#C2410C" stroke-width="2.5" marker-end="url(#a)"/>
+  <path d="M466 105 H482" stroke="#C2410C" stroke-width="2.5" marker-end="url(#a)"/>
+</svg>

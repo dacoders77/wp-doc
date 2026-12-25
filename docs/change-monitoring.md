@@ -1,20 +1,25 @@
 ---
 title: Change monitoring
-section: How backups work
-order: 12
-summary: How unauthorized changes to a live site are detected and rolled back.
+section: Backups
+order: 23
+summary: How unauthorized code changes are detected, reviewed and rolled back.
 ---
 
-## How it works
+## Code archive
 
-Every day the live site is compared with the last clean snapshot. If something changed that nobody authorized, the team is alerted, reviews the change, and rolls it back.
+All source-code changes are pushed to a private GitHub repository on a daily schedule, or hourly if needed. The repository holds a full history of every version.
 
-## What happens on an alert
+## Monitoring loop
 
-1. The monitor flags the difference between the live site and the clean copy.
-2. A team member reviews it to separate legitimate edits from malicious ones.
-3. Malicious or unauthorized changes are rolled back from the clean snapshot.
-4. The client is told what changed and what was done.
+A custom monitoring application continuously compares the production code with the archived version on GitHub.
 
-!!! warning "To confirm"
-    How the client approves legitimate changes (for example a planned site update) so they are not flagged.
+![Monitoring loop](img/monitoring.svg)
+
+1. **Compare.** Production is checked against the archive.
+2. **Alert.** On any unauthorized change, an email goes to the server admin and the designated cybersecurity officer.
+3. **Review.** A person confirms whether the change was authorized.
+4. **Roll back.** Unauthorized changes are reverted to the previous version and security is reinforced.
+
+## Why a human reviews every alert
+
+Automation finds differences; it cannot tell a planned update from an attack. Manual review keeps false alarms from causing rollbacks and makes sure real attacks are never ignored.
