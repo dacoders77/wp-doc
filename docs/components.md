@@ -1,7 +1,7 @@
 ---
 title: "11. Components"
-section: Development
-order: 42
+section: Developer manual
+order: 140
 summary: Let's Encrypt, cron and MySQL inside the stack.
 ---
 

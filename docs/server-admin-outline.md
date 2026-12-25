@@ -1,7 +1,7 @@
 ---
 title: "Server administrator manual (outline)"
 section: Troubleshooting
-order: 61
+order: 190
 summary: Topics for the server administrator manual.
 ---
 

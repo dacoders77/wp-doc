@@ -1,7 +1,7 @@
 ---
 title: "15. Old deployment log"
 section: Appendix
-order: 80
+order: 200
 summary: First deployment notes on Windows.
 ---
 

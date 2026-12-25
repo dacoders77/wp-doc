@@ -1,7 +1,7 @@
 ---
 title: "6. The way application works"
-section: Usage
-order: 31
+section: Deployment and usage
+order: 80
 summary: Container roles, GitHub storage and WordPress updates.
 ---
 

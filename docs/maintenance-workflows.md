@@ -1,7 +1,7 @@
 ---
 title: "9. Maintenance workflows"
-section: Usage
-order: 32
+section: Developer manual
+order: 120
 summary: Manual backup and restore, including from inside a container.
 ---
 

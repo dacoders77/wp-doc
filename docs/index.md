@@ -1,7 +1,7 @@
 ---
 title: "Backuper manual"
-section: Prologue
-order: 1
+section: Overview
+order: 10
 summary: Administrator and developer manual for Backuper, v0.36.
 ---
 

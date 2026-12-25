@@ -1,7 +1,7 @@
 ---
 title: "3. Architecture"
-section: Architecture
-order: 10
+section: Overview
+order: 50
 summary: Three containers on a Linux VPS, backups on GitHub.
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "2. Components and technology stack"
-section: Prologue
-order: 3
+section: Overview
+order: 30
 summary: Operating system, containers, languages and services.
 ---
 

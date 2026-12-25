@@ -1,7 +1,7 @@
 ---
 title: "2. Terms and definitions"
-section: Prologue
-order: 4
+section: Overview
+order: 40
 summary: Base repository, child repository, backup, hard copy.
 ---
 

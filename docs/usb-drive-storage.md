@@ -1,7 +1,7 @@
 ---
 title: "8.3 USB drive storage"
-section: Deployment
-order: 22
+section: Developer manual
+order: 110
 summary: Storage standards for power-independent backup devices.
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "4. Deployment"
-section: Deployment
-order: 20
+section: Deployment and usage
+order: 60
 summary: Fresh install, migration, hard copy restore and disaster recovery.
 ---
 

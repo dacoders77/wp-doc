@@ -1,7 +1,7 @@
 ---
 title: "5. Features"
-section: Usage
-order: 30
+section: Deployment and usage
+order: 70
 summary: Commands: start, backup, restore, reset, cleanup, hardcopy.
 ---
 

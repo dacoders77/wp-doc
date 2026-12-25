@@ -1,7 +1,7 @@
 ---
 title: "7. Developer manual"
-section: Development
-order: 40
+section: Developer manual
+order: 90
 summary: Base repository access and the main execution flow.
 ---
 

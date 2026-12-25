@@ -1,7 +1,7 @@
 ---
 title: "Debugging and common errors"
 section: Troubleshooting
-order: 60
+order: 180
 summary: Logs, line endings, permissions, entrypoints and certificates.
 ---
 

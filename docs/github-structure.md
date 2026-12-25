@@ -1,7 +1,7 @@
 ---
 title: "14. GitHub application structure"
-section: Architecture
-order: 12
+section: Developer manual
+order: 170
 summary: GitHub as a backup file server; backup tags.
 ---
 

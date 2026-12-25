@@ -1,7 +1,7 @@
 ---
 title: "1. Introduction"
-section: Prologue
-order: 2
+section: Overview
+order: 20
 summary: What Backuper is and who this manual is for.
 ---
 

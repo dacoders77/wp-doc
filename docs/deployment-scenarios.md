@@ -1,7 +1,7 @@
 ---
 title: "8. Deployment scenarios"
-section: Deployment
-order: 21
+section: Developer manual
+order: 100
 summary: Local development on Windows/macOS and hard copy deployment.
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "12. Docker stack and container structure"
-section: Architecture
-order: 11
+section: Developer manual
+order: 150
 summary: Development requirements, volumes and the three containers.
 ---
 

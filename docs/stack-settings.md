@@ -1,7 +1,7 @@
 ---
 title: "13. Stack settings"
-section: Configuration
-order: 50
+section: Developer manual
+order: 160
 summary: .env, .env.dist, GitHub token and subdomain setup.
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "10. Project file structure"
-section: Development
-order: 41
+section: Developer manual
+order: 130
 summary: Root, compose, maintain, var and wordpress directories.
 ---
 
