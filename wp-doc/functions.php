@@ -10,12 +10,13 @@ if ( isset( $_SERVER['HTTP_X_FORWARDED_PROTO'] ) && 'https' === strtolower( $_SE
 	$_SERVER['HTTPS'] = 'on';
 }
 
-define( 'WPDOC_VERSION', '1.1.0' );
+define( 'WPDOC_VERSION', '1.2.0' );
 define( 'WPDOC_PHONE', '(305) 789-6565' );
 define( 'WPDOC_TEL', 'tel:3057896565' );
 
 require get_template_directory() . '/inc/problems.php';
 require get_template_directory() . '/inc/leads.php';
+require get_template_directory() . '/inc/docs.php';
 
 add_action( 'after_setup_theme', function () {
 	add_theme_support( 'title-tag' );
@@ -25,7 +26,7 @@ add_action( 'after_setup_theme', function () {
 } );
 
 add_action( 'wp_enqueue_scripts', function () {
-	wp_enqueue_style( 'wpdoc-fonts', 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap', array(), null );
+	wp_enqueue_style( 'wpdoc-fonts', 'https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap', array(), null );
 	wp_enqueue_style( 'wpdoc', get_stylesheet_uri(), array( 'wpdoc-fonts' ), WPDOC_VERSION );
 	wp_enqueue_script( 'wpdoc', get_template_directory_uri() . '/assets/main.js', array(), WPDOC_VERSION, array( 'in_footer' => true, 'strategy' => 'defer' ) );
 	// No block library CSS on the front end except where posts use blocks.

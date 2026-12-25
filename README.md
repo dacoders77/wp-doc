@@ -52,3 +52,6 @@ categories: Hacked sites
 Markdown body...
 ```
 On push, the workflow converts it to HTML and creates or updates the post on the server (matched by slug). Deleting a file does not delete the post in WordPress.
+
+## Documentation (/docs/)
+Technical docs for IT teams live in `docs/*.md` (front matter: `title`, `section`, `order`, `summary`). The deploy builds them into the theme and serves them at `/docs/` with a sidebar, "On this page" links and previous/next navigation. Use `!!! warning "To confirm"` blocks for open items.

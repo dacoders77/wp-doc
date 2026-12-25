@@ -15,6 +15,7 @@
 			<div class="stack-sm">
 				<span class="eyebrow eyebrow--muted">Company</span>
 				<a href="<?php echo wpdoc_url( 'who-we-help' ); ?>">Who we help</a>
+				<a href="<?php echo wpdoc_url( 'docs' ); ?>">Documentation</a>
 				<a href="<?php echo wpdoc_url( 'blog' ); ?>">Blog</a>
 				<a href="<?php echo wpdoc_url( 'get-help' ); ?>">Get help</a>
 			</div>

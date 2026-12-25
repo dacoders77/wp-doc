@@ -28,6 +28,7 @@
 			<a href="<?php echo wpdoc_url( 'emergency-recovery' ); ?>">Emergency recovery</a>
 			<a href="<?php echo wpdoc_url( 'sitefix-care' ); ?>">SiteFix Care</a>
 			<a href="<?php echo wpdoc_url( 'who-we-help' ); ?>">Who we help</a>
+			<a href="<?php echo wpdoc_url( 'docs' ); ?>">Documentation</a>
 			<a href="<?php echo wpdoc_url( 'blog' ); ?>">Blog</a>
 			<span class="menu__label">Common problems</span>
 			<?php foreach ( wpdoc_problems() as $slug => $p ) : ?>

@@ -3,7 +3,7 @@ name: Deploy theme and posts
 on:
   push:
     branches: [main]
-    paths: ['wp-doc/**', 'posts/**', 'tools/**', 'site.json', '.github/workflows/deploy.yml']
+    paths: ['wp-doc/**', 'posts/**', 'docs/**', 'tools/**', 'site.json', '.github/workflows/deploy.yml']
   workflow_dispatch:
 
 concurrency: deploy
@@ -21,6 +21,9 @@ jobs:
         run: |
           pip install --quiet markdown
           python3 tools/build-posts.py posts build/posts
+
+      - name: Build docs
+        run: python3 tools/build-docs.py docs wp-doc/docs-build
 
       - name: SSH key
         env:
