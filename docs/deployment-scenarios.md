@@ -9,7 +9,7 @@ There are multiple deployment and installation strategies available such as prod
 
 ## 8.1 Local development installation
 
-Since most of the development is done under Windows, the following scenarios will describe exactly this case. Not all the features of the Backuper will work due to OS restrictions, lack of real domain name and few more constraints.
+Since most of the development is done under Windows, the following scenarios will describe exactly this case. Not all the features of the SiteFix305 will work due to OS restrictions, lack of real domain name and few more constraints.
 
 ### 8.1.1 Local none-linux deployment. Solution 1
 

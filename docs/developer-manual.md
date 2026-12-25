@@ -11,7 +11,7 @@ The following section of the manual is intended for software developers, server 
 
 ## 7.1 Obtain access to the base repository
 
-By default, you cannot access the base repository. The main reason is that child repositories containing source code and backups (which may include user-sensitive data) cannot be set to private if the base repository is public—even though **Backuper** itself is open-source.  
+By default, you cannot access the base repository. The main reason is that child repositories containing source code and backups (which may include user-sensitive data) cannot be set to private if the base repository is public—even though **SiteFix305** itself is open-source.  
 
 However, if you’ve read this manual and still don’t have access, you’re likely interested in contributing! Feel free to send us a message to request access.  
 ![Invitation to collaborate on the base repository](img/shots/github-invite.png)

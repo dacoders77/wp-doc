@@ -5,7 +5,7 @@ order: 70
 summary: Commands: start, backup, restore, reset, cleanup, hardcopy.
 ---
 
-Backuper contains a number of features that are accessible via command line execution. An open SSH or PowerShell VPS session is required to operate the features. The commands are executed the Linux way, starting with
+SiteFix305 contains a number of features that are accessible via command line execution. An open SSH or PowerShell VPS session is required to operate the features. The commands are executed the Linux way, starting with
 
 ![Commands](img/commands.svg)
 
@@ -64,9 +64,9 @@ source hardcopy
 
 There is no specific "restore" feature. Restoring a zipped backup, which is a standard ZIP archive, is straightforward: simply extract its contents and execute the file. Once extracted, the stack will be deployed and ready for execution.
 
-## 5.8 Restore wordpress with no Backuper
+## 5.8 Restore wordpress with no SiteFix305
 
-This is not a feature but a procedure for running a WordPress instance outside the Backuper environment.
+This is not a feature but a procedure for running a WordPress instance outside the SiteFix305 environment.
 
 To do this, extract the contents of the zipped backup file. Then, create a new YAML file that includes only the WordPress and MySQL containers. Configure the database connection by updating the docker-compose.yml file and WordPress settings. Finally, deploy the stack using only these two containers.
 

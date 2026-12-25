@@ -91,7 +91,7 @@ Unpack zip
 
 ## 4.4 Deployment for development purposes
 
-The Backuper software is open-source and distributed under the GNU General Public License (GNU GPL). You can fork the base repository and continue developing your own version of Backuper according to your needs.
+The SiteFix305 software is open-source and distributed under the GNU General Public License (GNU GPL). You can fork the base repository and continue developing your own version of SiteFix305 according to your needs.
 
 Various developer environments and popular workflows are discussed at the end of this manual to help you get started with customization and further development.
 

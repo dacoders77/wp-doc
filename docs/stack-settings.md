@@ -98,7 +98,7 @@ Depict that certain info should be posted to DNS settings (obtained while docker
 
 ## 13.5 GitHub Personal Access Token (PAT)
 
-You will need to create a GitHub Personal Access Token (PAT) to allow Backuper to communicate with GitHub.Even if you have successfully cloned the base repository, you will still need the administrator to grant you the necessary permissions to access it. By default, the repository is private.
+You will need to create a GitHub Personal Access Token (PAT) to allow SiteFix305 to communicate with GitHub.Even if you have successfully cloned the base repository, you will still need the administrator to grant you the necessary permissions to access it. By default, the repository is private.
 
 If you don’t already have a GitHub token, you can create one:
 
