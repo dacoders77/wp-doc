@@ -4,7 +4,13 @@
  */
 defined( 'ABSPATH' ) || exit;
 
-define( 'WPDOC_VERSION', '1.0.1' );
+// Behind Cloudflare (Flexible SSL) the server sees plain HTTP; trust the proxy's header
+// so WordPress knows the visitor is on HTTPS and doesn't loop redirects.
+if ( isset( $_SERVER['HTTP_X_FORWARDED_PROTO'] ) && 'https' === strtolower( $_SERVER['HTTP_X_FORWARDED_PROTO'] ) ) {
+	$_SERVER['HTTPS'] = 'on';
+}
+
+define( 'WPDOC_VERSION', '1.0.2' );
 define( 'WPDOC_PHONE', '(305) 789-6565' );
 define( 'WPDOC_TEL', 'tel:3057896565' );
 

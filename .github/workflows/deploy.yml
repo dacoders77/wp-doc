@@ -3,7 +3,7 @@ name: Deploy theme and posts
 on:
   push:
     branches: [main]
-    paths: ['wp-doc/**', 'posts/**', 'tools/**', '.github/workflows/deploy.yml']
+    paths: ['wp-doc/**', 'posts/**', 'tools/**', 'site.json', '.github/workflows/deploy.yml']
   workflow_dispatch:
 
 concurrency: deploy
@@ -46,8 +46,8 @@ jobs:
           SSH_HOST: ${{ secrets.SSH_HOST }}
           SSH_USER: ${{ secrets.SSH_USER }}
         run: |
-          cp tools/sync-posts.php build/sync-posts.php
+          cp tools/sync-posts.php tools/site-settings.php site.json build/
           rsync -rlz --delete -e "ssh -i ~/.ssh/deploy_key" \
             build/ "$SSH_USER@$SSH_HOST:wpdoc-sync/"
           ssh -i ~/.ssh/deploy_key "$SSH_USER@$SSH_HOST" \
-            'wp --path=/var/www/wordpress eval-file ~/wpdoc-sync/sync-posts.php ~/wpdoc-sync/posts'
+            'wp --path=/var/www/wordpress eval-file ~/wpdoc-sync/site-settings.php ~/wpdoc-sync/site.json && wp --path=/var/www/wordpress eval-file ~/wpdoc-sync/sync-posts.php ~/wpdoc-sync/posts'
