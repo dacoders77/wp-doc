@@ -25,7 +25,7 @@
 				<span>Serving the US and Canada</span>
 			</div>
 		</div>
-		<div class="site-footer__legal">&copy; <?php echo esc_html( gmdate( 'Y' ) ); ?> SiteFix305 · Florida, USA</div>
+		<div class="site-footer__legal">SiteFix305 is operated by ZEBRA306 LLC. &copy; <?php echo esc_html( gmdate( 'Y' ) ); ?> ZEBRA306 LLC.</div>
 	</div>
 </footer>
 <?php wp_footer(); ?>
