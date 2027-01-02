@@ -53,7 +53,7 @@ function wpdoc_handle_lead() {
 	$key      = isset( $_POST['problem'] ) ? sanitize_key( wp_unslash( $_POST['problem'] ) ) : '';
 	$slug     = wpdoc_problem_slug_by_key( $key );
 	$data     = array(
-		'problem'  => $slug ? $problems[ $slug ]['label'] : 'Not sure',
+		'problem'  => $slug ? $problems[ $slug ]['label'] : ( 'notworking' === $key ? 'Site not working' : 'Not sure' ),
 		'business' => isset( $_POST['business'] ) ? sanitize_text_field( wp_unslash( $_POST['business'] ) ) : '',
 		'website'  => isset( $_POST['website'] ) ? sanitize_text_field( wp_unslash( $_POST['website'] ) ) : '',
 		'phone'    => isset( $_POST['phone'] ) ? sanitize_text_field( wp_unslash( $_POST['phone'] ) ) : '',

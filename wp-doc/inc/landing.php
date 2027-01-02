@@ -30,7 +30,7 @@ add_filter( 'body_class', function ( $classes ) {
 
 add_filter( 'document_title_parts', function ( $parts ) {
 	if ( wpdoc_is_landing() ) {
-		$parts['title'] = 'WordPress site down or hacked? Fixed today';
+		$parts['title'] = 'WordPress site not working? Fixed today';
 	}
 	return $parts;
 } );
