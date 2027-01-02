@@ -10,7 +10,7 @@ if ( isset( $_SERVER['HTTP_X_FORWARDED_PROTO'] ) && 'https' === strtolower( $_SE
 	$_SERVER['HTTPS'] = 'on';
 }
 
-define( 'WPDOC_VERSION', '1.4.0' );
+define( 'WPDOC_VERSION', '1.5.0' );
 define( 'WPDOC_PHONE', '(305) 789-6565' );
 define( 'WPDOC_TEL', 'tel:3057896565' );
 
@@ -18,6 +18,7 @@ require get_template_directory() . '/inc/problems.php';
 require get_template_directory() . '/inc/leads.php';
 require get_template_directory() . '/inc/docs.php';
 require get_template_directory() . '/inc/landing.php';
+require get_template_directory() . '/inc/zoho.php';
 
 add_action( 'after_setup_theme', function () {
 	add_theme_support( 'title-tag' );

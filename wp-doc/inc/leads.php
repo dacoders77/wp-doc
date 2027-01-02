@@ -75,6 +75,10 @@ function wpdoc_handle_lead() {
 		foreach ( $data as $k => $v ) {
 			update_post_meta( $lead_id, '_wpdoc_' . $k, $v );
 		}
+		update_post_meta( $lead_id, '_wpdoc_origin', $back );
+		if ( function_exists( 'wpdoc_zoho_push_lead' ) ) {
+			wpdoc_zoho_push_lead( $lead_id, $data, $back );
+		}
 	}
 
 	$body = '';
@@ -103,6 +107,9 @@ add_action( 'add_meta_boxes_wpdoc_lead', function () {
 			}
 			echo '<tr><th>' . esc_html( $label ) . '</th><td>' . $v . '</td></tr>'; // phpcs:ignore WordPress.Security.EscapeOutput
 		}
+		$zid  = get_post_meta( $post->ID, '_wpdoc_zoho_id', true );
+		$zerr = get_post_meta( $post->ID, '_wpdoc_zoho_error', true );
+		echo '<tr><th>Zoho CRM</th><td>' . esc_html( $zid ? 'Sent (ID ' . $zid . ')' : ( $zerr ? 'Not sent: ' . $zerr : 'Not sent' ) ) . '</td></tr>';
 		echo '<tr><th>Received</th><td>' . esc_html( get_the_date( 'M j, Y g:i a', $post ) ) . '</td></tr></table>';
 	}, 'wpdoc_lead', 'normal', 'high' );
 } );
